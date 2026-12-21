@@ -1243,3 +1243,8 @@ main.journal{max-width:none}
 .stkys-label{display:flex;align-items:center;gap:6px;transform:rotate(-2.2deg);transform-origin:left center}
 .stkys-label .fx-pin{width:17px;height:17px;flex:none;margin-top:-3px}
 .stky.flat::after{display:none}
+/* Style guide on the shared frame: centered title at the Writing / Playground height, a centered 1040px column, Courier section labels */
+.sg{max-width:none;padding:0 var(--gut) clamp(72px,10vw,140px)}
+.sg .pg-head{padding-top:clamp(80px,17vh,170px)}
+.sg-sec{max-width:1040px;margin:0 auto}
+.sg-sec h2{font:13px/1.4 var(--mono);color:var(--muted);letter-spacing:0;margin:0 0 24px}

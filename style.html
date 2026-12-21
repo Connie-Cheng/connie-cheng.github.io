@@ -17,7 +17,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=53">
+<link rel="stylesheet" href="style.css?v=54">
 </head>
 <body>
 <header class="nav">
@@ -25,33 +25,33 @@
   <nav aria-label="Main"><ul><li><a href="index.html">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
 </header>
 <main class="sg">
-  <header class="sg-head"><h1>Style guide</h1></header>
+  <header class="pg-head"><h1 data-type>Style guide</h1></header>
 
-  <section class="sg-sec"><h2>Color</h2>
+  <section class="sg-sec"><h2>color</h2>
     <h3>Neutrals</h3><div class="sg-sws"><div class="sg-sw"><span style="background:#18181B"></span><b>ink</b><code>#18181B</code><em>Headings, names</em></div><div class="sg-sw"><span style="background:#3F3F46"></span><b>body</b><code>#3F3F46</code><em>Body copy</em></div><div class="sg-sw"><span style="background:#8A8A93"></span><b>muted</b><code>#8A8A93</code><em>Descriptions, captions</em></div><div class="sg-sw"><span style="background:#B4B4BC"></span><b>faint</b><code>#B4B4BC</code><em>Meta, icons at rest</em></div><div class="sg-sw"><span style="background:#EEEEF0;box-shadow:inset 0 0 0 1px #EEEEF0"></span><b>rule</b><code>#EEEEF0</code><em>Hairlines</em></div><div class="sg-sw"><span style="background:#F6F6F7;box-shadow:inset 0 0 0 1px #EEEEF0"></span><b>wash</b><code>#F6F6F7</code><em>Cover backdrops</em></div><div class="sg-sw"><span style="background:#FFFFFF;box-shadow:inset 0 0 0 1px #EEEEF0"></span><b>white</b><code>#FFFFFF</code><em>Page</em></div></div>
     <h3>Accent</h3><div class="sg-sws"><div class="sg-sw"><span style="background:#E5482A"></span><b>accent</b><code>#E5482A</code><em>Hover, active, opened</em></div><div class="sg-sw"><span style="background:#FDECE7"></span><b>accent wash</b><code>#FDECE7</code><em>Text selection</em></div></div>
     <h3>Notes</h3><div class="sg-sws"><div class="sg-sw"><span style="background:#EBF8EF"></span><b>note</b><code>#EBF8EF</code><em>Margin-note highlight</em></div><div class="sg-sw"><span style="background:#2F8A57"></span><b>note ink</b><code>#2F8A57</code><em>Note numbers</em></div></div>
   </section>
 
-  <section class="sg-sec"><h2>Typography</h2>
+  <section class="sg-sec"><h2>typography</h2>
     <div class="sg-type"><div><p class="sg-k">Geist</p><p style="font-family:var(--sans);font-size:28px;color:var(--ink)">Interface and body</p><p>Navigation, intros, cards, case-study text. 400 and 500 only.</p></div>
     <div><p class="sg-k">Newsreader</p><p style="font-family:var(--serif);font-weight:300;font-size:30px;color:var(--ink)">Titles and quotes</p><p>Project titles, section claims, pull quotes. Light, never bold.</p></div>
     <div><p class="sg-k">Courier Prime</p><p style="font-family:var(--mono);font-size:24px;color:var(--ink)">Writing and labels</p><p>Essays, meta lines, the footer.</p></div></div>
     <table class="sg-scale"><tr><td>12</td><td style="font-size:12px">Fine print, footer</td></tr><tr><td>13</td><td style="font-size:13px">Meta: venue &bull; year</td></tr><tr><td>14</td><td style="font-size:14px">Navigation, captions</td></tr><tr><td>15</td><td style="font-size:15px">Body, card titles</td></tr><tr><td>20&ndash;24</td><td style="font-size:22px;color:var(--ink)">Home introduction</td></tr><tr><td>34&ndash;48</td><td style="font-family:var(--serif);font-weight:300;font-size:44px;color:var(--ink)">Project title</td></tr></table>
   </section>
 
-  <section class="sg-sec"><h2>Space, radius, depth</h2>
+  <section class="sg-sec"><h2>space, radius, depth</h2>
     <div class="sg-space"><div><span style="width:4px;height:4px"></span><code>4</code></div><div><span style="width:8px;height:8px"></span><code>8</code></div><div><span style="width:12px;height:12px"></span><code>12</code></div><div><span style="width:16px;height:16px"></span><code>16</code></div><div><span style="width:24px;height:24px"></span><code>24</code></div><div><span style="width:32px;height:32px"></span><code>32</code></div><div><span style="width:48px;height:48px"></span><code>48</code></div><div><span style="width:64px;height:64px"></span><code>64</code></div><div><span style="width:96px;height:96px"></span><code>96</code></div></div>
     <p>Content up to 1360px wide. Page gutter 64px desktop, 20px mobile. Card grid gap 56px vertical, 32px horizontal.</p>
     <div class="sg-radii"><div style="border-radius:6px">6<br><em>images in frames</em></div><div style="border-radius:12px">12<br><em>covers</em></div><div style="border-radius:999px">pill<br><em>buttons</em></div><div class="sg-shadow">media shadow<br><em>framed screenshots</em></div></div>
   </section>
 
-  <section class="sg-sec"><h2>Icons</h2>
+  <section class="sg-sec"><h2>icons</h2>
     <p>Line icons on a 24px grid, no fills. Vermilion when active.</p>
     <div class="sg-icons"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l3.5-1 10-10-2.5-2.5-10 10z"/><path d="M13.5 6l2.5 2.5M4 20l6-6"/></svg><span>designer</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5 20 20"/></svg><span>researcher</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l3 2-3 2M12 15h5"/></svg><span>ai</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="7" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="12" cy="18" r="2.2"/><path d="M8 8l3 8M16 8l-3 8M8.2 6.8l7.6-.6"/></svg><span>cognition</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h5a2 2 0 1 1 4 0h5v5a2 2 0 1 0 0 4v5h-5a2 2 0 1 0-4 0H5v-5a2 2 0 1 1 0-4z"/></svg><span>tools</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="15" height="12" rx="2"/><circle cx="10.5" cy="13" r="3.2"/><path d="M20 10c1 1.6 1 4.4 0 6"/></svg><span>instruments</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg><span>arrow</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>mail</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><span>plus</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg><span>close</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg><span>chevron</span></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l3 3v15H6z"/><path d="M9 10h6M9 14h6M9 18h3"/></svg><span>note</span></div></div>
   </section>
 
-  <section class="sg-sec"><h2>Components</h2>
+  <section class="sg-sec"><h2>components</h2>
     <h3>Project card</h3>
     <div class="sg-card"><article class="pcard" data-kinds="design research"><a class="cover bleed" href="lumia.html" style="--tint:#2C6E7F" data-pigment="view"><img src="img/lm-cover.webp" alt="LUMIA" loading="lazy"></a><div class="pc-text"><h3><a href="lumia.html">LUMIA</a></h3><p>A handheld, camera-inspired device that turns what you frame into music.</p><ul class="tags"><li>Hardware</li><li>NeurIPS ’25</li></ul></div></article><article class="pcard" data-kinds="design research"><a class="cover frame" href="caisey.html" style="--tint:#F6F6F7" data-pigment="view"><img src="img/cs-instructor-after.webp" alt="CAiSEY" loading="lazy"></a><div class="pc-text"><h3><a href="caisey.html">CAiSEY</a></h3><p>Redesigning and helping build an AI voice tool for case-study prep.</p><ul class="tags"><li>UI/UX</li><li>Internship</li></ul></div></article></div>
     <p class="sg-note">Covers are 16:11. <b>Bleed</b> for photographs, <b>frame</b> for screenshots, which float on the wash with a 6px radius and the media shadow.</p>
@@ -61,7 +61,7 @@
     <p class="sg-demo-note">Tools should <mark class="hl">foreground relational structure</mark><sup class="sn">1</sup> to generate cognitive leverage.</p>
   </section>
 
-  <section class="sg-sec"><h2>Motion</h2><table class="sg-scale"><tr><td>200ms</td><td>Hover and color</td></tr><tr><td>400ms</td><td>Covers scale 1.025 on hover</td></tr><tr><td>800ms</td><td>Cover recordings fade in on hover</td></tr><tr><td>900ms</td><td>Home page eases in; titles type themselves once</td></tr></table></section>
+  <section class="sg-sec"><h2>motion</h2><table class="sg-scale"><tr><td>200ms</td><td>Hover and color</td></tr><tr><td>400ms</td><td>Covers scale 1.025 on hover</td></tr><tr><td>800ms</td><td>Cover recordings fade in on hover</td></tr><tr><td>900ms</td><td>Home page eases in; titles type themselves once</td></tr></table></section>
 </main>
 <footer class="footer">
   <div class="lingo">
@@ -80,6 +80,6 @@
     </ul>
   </div>
 </footer>
-<script src="main.js?v=53"></script>
+<script src="main.js?v=54"></script>
 </body>
 </html>
