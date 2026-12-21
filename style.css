@@ -1250,3 +1250,13 @@ main.journal{max-width:none}
 .sg-sec h2{font:13px/1.4 var(--mono);color:var(--muted);letter-spacing:0;margin:0 0 24px}
 /* About: the photo always takes its column's width (it was taking its height from the film strip and sliding under it at 860-1200px) */
 .csheet.film .cs-big{width:100%;height:auto;align-self:start}
+/* About on phones: the film strip hugs the photo, its frames get a fixed 4:3 box (Safari sized them from aspect-ratio
+   and let the strip spill into the text), and the edge label gets reserved room instead of floating */
+@media (max-width:600px){
+  .csheet.film{gap:6px}
+  .csheet.film .cs-strip li{flex:1 1 0;min-width:0}
+  .csheet.film .cs-strip button{aspect-ratio:auto;height:0;padding-top:75%}
+  .csheet.film .cs-strip img{position:absolute;inset:0}
+  .cs-film{margin-bottom:22px}
+  .ab2-top > .csheet{margin:6px 0 8px}
+}
