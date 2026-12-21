@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LUMIA | Connie Cheng</title>
+<meta name="description" content="A handheld, camera-inspired device that turns what you frame into music you can layer in real time.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="LUMIA | Connie Cheng">
+<meta property="og:description" content="A handheld, camera-inspired device that turns what you frame into music you can layer in real time.">
+<meta property="og:url" content="https://connie-cheng.github.io/lumia.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
+</header>
+<main>
+  <a class="back" href="index.html#work">&larr; back to work</a>
+  <header class="p-hero">
+    <p class="meta">neurips 2025 creative ai track - paper + poster</p>
+    <h1>LUMIA</h1>
+    <p class="thesis">A handheld, camera-inspired device that turns what you frame into music you can layer in real time.</p>
+  </header>
+  <div class="p-media"><figure class="shot hero-shot"><img src="img/lm-hand.webp" alt="LUMIA in hand, with a filter disk being placed over the viewfinder" loading="lazy"></figure></div>
+  <dl class="facts"><div><dt>role</dt><dd>Co-first author; ideation, industrial design, fabrication, UI</dd></div><div><dt>authors</dt><dd>Connie Cheng*, Chung-Ta Huang*, Vealy Lai (*equal contribution)</dd></div><div><dt>venue</dt><dd>NeurIPS 2025 Creative AI Track, presented Dec 1, 2025</dd></div><div><dt>timeline</dt><dd>3 months</dd></div><div><dt>built with</dt><dd>GPT-4 Vision, Stable Audio 2.0, Tone.js, TonnAI, Arduino</dd></div></dl>
+  <dl class="claims"><div><dt>contribution</dt><dd>We propose composition that starts with framing a scene: a handheld device that pairs a vision-language model with generative audio.</dd></div><div><dt>limits</dt><dd>A formative study with three audio engineers, who valued the speed but rated their sense of authorship 4.0 out of 10. Next is giving control back, tested with more musicians over time.</dd></div></dl>
+
+  <section class="block">
+    <p class="label">overview</p>
+    <div><h2>Music composition that begins with a photograph.</h2><p>Most generative music tools are screen-based and prompt-driven, which leaves little room for physical engagement or improvisation. LUMIA moves composition off the screen: you frame a scene, choose instruments, and layer loops on a device that feels closer to a camera than a DAW.</p><p>A captured frame goes to GPT-4 Vision, which returns objects, mood, genre, and tempo. Those descriptors are merged with your instrumentation into one prompt for Stable Audio 2.0, which generates a 15-second stereo loop. A Tone.js engine layers loops live with beat-aware, equal-power crossfades. LUMIA extends the idea of <em>Large Language Objects</em>, generative models embedded in physical things, from navigating sound to composing it.</p><div class="stats"><div><p class="big">~1.2s</p><p class="small">scene analysis with GPT-4 Vision</p></div><div><p class="big">~3.8s</p><p class="small">to generate each 15-second loop</p></div><div><p class="big">$0.14</p><p class="small">per generated clip</p></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">physical form</p>
+    <div><h2>A handheld camera form with a record-player interaction.</h2><p>Five buttons: four select instruments (keys, guitar, bass, percussion) and one captures and plays back. LEDs show which instruments are active; a small display shows tempo, genre, section role, and audio levels; a built-in speaker plays loops. On the front, swappable color and texture filter disks sit in front of the lens and change the music, and they look like records.</p><figure class="shot tall"><img src="img/lm-annotated.webp" alt="LUMIA front: camera button, viewfinder, and color/texture filter disk" loading="lazy"><figcaption>Camera button, viewfinder, and color / texture filters.</figcaption></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">form evolution</p>
+    <div><h2>Form development across three prototype iterations.</h2><ol class="nums"><li><span class="n">(01)</span><h3>Walkman</h3><p>Inspired by handheld music devices, but the form didn’t indicate how to use it.</p></li><li><span class="n">(02)</span><h3>Camera + scroll wheel</h3><p>Clearly a camera, but it still couldn’t select meaningful musical elements.</p></li><li><span class="n">(03)</span><h3>Camera + soundboard</h3><p>Instrument buttons, a beat-matching window, and a looping button merge the two.</p></li></ol><div class="car" data-car aria-label="Form studies"><div class="car-track" tabindex="0"><figure class="c-item"><img src="img/lm-form-evolution.webp" alt="Form evolution, from the paper" loading="lazy"><figcaption>Form evolution, from the paper</figcaption></figure><figure class="c-item"><img src="img/lm-drawings.webp" alt="Dimensioned sketches of LUMIA from four views" loading="lazy"><figcaption>Dimensioned sketches</figcaption></figure><figure class="c-item"><img src="img/lm-exploded.webp" alt="Exploded CAD of LUMIA&rsquo;s enclosure, screen, buttons, and filter disk" loading="lazy"><figcaption>Exploded CAD</figcaption></figure><figure class="c-item"><img src="img/lm-disks.webp" alt="Six etched acrylic filter disks in different colors" loading="lazy"><figcaption>The filter disks</figcaption></figure></div><div class="car-nav"><button type="button" data-d="-1" aria-label="previous">&larr;</button><span class="car-count">1 / 4</span><button type="button" data-d="1" aria-label="next">&rarr;</button></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">system</p>
+    <div><h2>System architecture: a hardware controller, a browser-based orchestrator, and cloud models.</h2><p>The architecture keeps physical feedback instant while the slow, asynchronous AI work happens in the background. The Arduino firmware is a simple finite-state loop (buttons, display, LEDs); all playback logic lives in the browser.</p><figure class="shot "><img src="img/lm-diagram.webp" alt="LUMIA system diagram: device, AI services, and audio processing" loading="lazy"></figure><figure class="shot" style="margin-top:24px"><img src="img/lm-pcb.webp" alt="LUMIA circuit board layout with Kailh key switches" loading="lazy"><figcaption>The board layout.</figcaption></figure><ol class="nums"><li><span class="n">(01)</span><h3>Caption</h3><p>A frame goes to GPT-4V, which returns a structured caption: scene, salient objects, mood, section role, genre, and BPM.</p></li><li><span class="n">(02)</span><h3>Compose the prompt</h3><p>The caption merges with 1–3 chosen instruments, section modifiers (“higher energy, catchy hook” for a chorus), and variation cues (“motif development”).</p></li><li><span class="n">(03)</span><h3>Generate and layer</h3><p>Stable Audio 2.0 returns a 15-second, 44.1 kHz loop; the engine schedules it with bar-aligned crossfades, and TonnAI handles mixing and mastering.</p></li></ol><p class="label" style="margin:22px 0 6px">example prompt</p><pre class="prompt-ex">keys, guitar section, purple neon streetlight sign at night, moody, lush,
+ambient chill, steady groove, subtle variation, same sound palette as previous section</pre></div>
+  </section>
+  <section class="block">
+    <p class="label">web interface</p>
+    <div><h2>A web interface with three modes: soundtrack viewer, clip composer, and mixer.</h2><figure class="shot "><img src="img/lm-web.webp" alt="LUMIA web interface: soundtrack viewer, clip composer, and mixing mode" loading="lazy"></figure><figure class="shot" style="margin-top:24px"><img src="img/lm-mix.webp" alt="Remix and blend your memories: photos and sounds arranged on two dials, with mood tags" loading="lazy"><figcaption>Remix and blend your memories.</figcaption></figure><ol class="nums"><li><span class="n">(01)</span><h3>Soundtrack viewer</h3><p>Listen to tracks beside the photos that inspired them, sorted by sentiment and mood.</p></li><li><span class="n">(02)</span><h3>Clip composer</h3><p>Build a song by selecting a set of individual clips.</p></li><li><span class="n">(03)</span><h3>Mixing mode</h3><p>Rotate disks to align photos with filters and make audio-visual mixes.</p></li></ol></div>
+  </section>
+  <section class="block">
+    <p class="label">evaluation</p>
+    <div><h2>Audio engineers valued the speed, but wanted more control over the output.</h2><p>In a formative study, three professional audio engineers (4–6 years of experience) used LUMIA for 25–30 minutes each to make multi-section tracks of 120–150 seconds. Surveys and semi-structured interviews covered co-creation and agency, musical quality, audio mapping, flow, and value.</p><div class="stats"><div><p class="big">4.0 / 10</p><p class="small">average sense of authorship</p></div><div><p class="big">6.3 / 10</p><p class="small">match with expectations</p></div><div><p class="big">3</p><p class="small">professional audio engineers</p></div></div><blockquote class="pq"><p>Starting from images rather than a DAW template enabled faster vibe-finding.</p><cite>participant</cite></blockquote><p>They asked for optional genre and BPM locks, finer edits to layers, a legend explaining how visuals map to sound, and lower latency, and imagined using it for sketching ideas, mood-boarding on set, and backing tracks for short video.</p></div>
+  </section>
+  <section class="block">
+    <p class="label">humanity</p>
+    <div><h2>Keeping the musician in control of the composition.</h2><p>The paper responds to the track’s theme of <em>Humanity</em>: what does it mean to be human when creativity is co-authored with machines? Framing, instrument choice, and scene selection shape what the model can do, so every track carries both human intent and machine contribution. The camera form is a deliberate nod to photography, which also democratized image-making. LUMIA avoids anthropomorphizing the AI and treats it as a responsive instrument, a thread I continue in <a href="beyond-anthropomorphism.html">Beyond Anthropomorphism</a>.</p></div>
+  </section>
+  <section class="block">
+    <p class="label">next</p>
+    <div><h2>Next: a tighter mapping between gesture and sound.</h2><ul class="pts"><li>Gesture-controlled effects for pitch, duration, reverb, and volume.</li><li>A prompt-editing layer to refine scene descriptions before generating.</li></ul></div>
+  </section>
+  <section class="block">
+    <p class="label">outcome</p>
+    <div><h2>Published and presented at NeurIPS 2025, Creative AI Track.</h2><a class="paper" href="#"><span><strong>LUMIA: A Handheld Vision-to-Music System for Real-Time, Embodied Composition</strong><span class="meta" style="margin:0">NeurIPS 2025 Creative AI Track. <b>Connie Cheng</b>*, Chung-Ta Huang*, Vealy Lai (* equal contribution)</span></span><span class="request">read the paper</span></a><div style="height:12px"></div><a class="paper" href="#"><span><strong>Poster</strong><span class="meta" style="margin:0">NeurIPS 2025, December 1</span></span><span class="request">view the poster</span></a><p class="ack">Thanks to Prof. Marcelo Coelho for his guidance, to Sergio Mutis, Chenyue Dai, and Quincy Kuang for feedback, to William McKenna for shop mentorship, and to the MIT 4.043/4.044 Design Studio community.</p></div>
+  </section>
+  <a class="next" href="beyond-anthropomorphism.html"><p class="meta">next project</p><p class="card-title">Beyond Anthropomorphism</p></a>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+</body>
+</html>

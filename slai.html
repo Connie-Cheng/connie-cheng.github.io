@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Did you think that, or did AI? | Connie Cheng</title>
+<meta name="description" content="Mapping how people delegate thinking to AI across everyday tasks, and designing prompts that ask for understanding instead of answers.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="Did you think that, or did AI? | Connie Cheng">
+<meta property="og:description" content="Mapping how people delegate thinking to AI across everyday tasks, and designing prompts that ask for understanding instead of answers.">
+<meta property="og:url" content="https://connie-cheng.github.io/slai.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
+</header>
+<main>
+  <a class="back" href="index.html#work">&larr; back to work</a>
+  <header class="p-hero">
+    <p class="meta">ongoing research - harvard student leaders in ai - berkman klein center - 2026</p>
+    <h1>Did you think that, or did AI?</h1>
+    <p class="thesis">Mapping how people delegate thinking to AI across everyday tasks, and designing prompts that ask for understanding instead of answers.</p>
+  </header>
+  <div class="p-media"><figure class="shot hero-shot"><img src="img/sl-tool.webp" alt="Did you think that, or did AI?" loading="lazy"></figure></div>
+  <dl class="facts"><div><dt>role</dt><dd>Student leader; built the prompt-improvement tool</dd></div><div><dt>team</dt><dd>Connie Cheng (first author), Olivia Seow, Rifaa Tajani, Jesus Barrios, Jade Nair</dd></div><div><dt>program</dt><dd>Student Leaders in AI (SLAI), Berkman Klein Center for Internet &amp; Society</dd></div><div><dt>status</dt><dd>Ongoing</dd></div><div><dt>methods</dt><dd>Prompt analysis, prototyping, planned qualitative study</dd></div></dl>
+  <dl class="claims"><div><dt>contribution</dt><dd>We propose six axes of question quality, grounded in Bloom’s taxonomy and self-regulated learning, and an in-interface nudge toward better questions.</dd></div><div><dt>limits</dt><dd>Ongoing and early. The next step is testing whether the nudge changes how people ask, and what they learn, over a semester.</dd></div></dl>
+
+  <section class="block">
+    <p class="label">why</p>
+    <div><h2>People say they check AI’s answers. Over time, they check less.</h2><p>At the start of the semester, most students said they engage critically with AI responses. The data showed verification declining over the term. We want to understand the gap between what people say and what they do when they use LLMs.</p></div>
+  </section>
+  <section class="block">
+    <p class="label">the study</p>
+    <div><h2>Four everyday tasks.</h2><div class="tasks"><span style="--c:#8DB83A">Learning a new concept</span><span style="--c:#0F5A63">Helping with a problem set</span><span style="--c:#E0A060">Writing an email</span><span style="--c:#B784C8">Creative work</span></div></div>
+  </section>
+  <section class="block">
+    <p class="label">premise</p>
+    <div><h2>Questions are indicators of cognitive effort.</h2><p>We treat prompts as evidence of how someone is thinking, not as neutral inputs. Answer-seeking prompts aim to end the exchange quickly; learning-oriented prompts drive iteration, reflection, and conceptual change. With LLMs, the quality of the question largely decides whether you get shallow output or deeper understanding.</p></div>
+  </section>
+  <section class="block">
+    <p class="label">framework</p>
+    <div><h2>Six axes of question quality.</h2><p>A framework for scoring and scaffolding the depth of a question, grounded in Bloom’s taxonomy, self-regulated learning, and epistemic cognition research.</p><figure class="shot "><img src="img/sl-axes.webp" alt="Six axes of question quality" loading="lazy"></figure><ul class="axes"><li><b>Depth</b> recall → create</li><li><b>Generativity</b> dead end → branching</li><li><b>Transfer</b> context-specific → general principle</li><li><b>Constraint clarity</b> too vague → too narrow, with a well-scoped ideal</li><li><b>Effort alignment</b> too easy → too hard, with desirable difficulty in the middle</li><li><b>Epistemic intent</b> extractive → evaluative</li></ul></div>
+  </section>
+  <section class="block">
+    <p class="label">what I built</p>
+    <div><h2>A prompt tool that teaches what a good question looks like.</h2><p>Building on the team’s analysis of learning traces, I prototyped an in-interface intervention. You write a prompt the way you normally would; the tool shows what’s working and what’s missing (context, intent, specificity), names the assumptions your prompt makes, and offers rewrites you can pick from: go deeper, add context, or compare.</p><ol class="nums"><li><span class="n">(01)</span><h3>Write your prompt</h3><p>Type what you’d normally send, even a rough version.</p></li><li><span class="n">(02)</span><h3>See what’s missing</h3><p>Strengths and gaps in context, intent, and specificity are highlighted.</p></li><li><span class="n">(03)</span><h3>Pick a better version</h3><p>Choose a rewrite that asks for understanding, adds context, or compares trade-offs.</p></li></ol><figure class="shot"><img src="img/sl-tool.webp" alt="Prompt improvement tool" loading="lazy"></figure><p class="status"><svg class="shp" viewBox="0 0 24 24" fill="#3F53C9" aria-hidden="true"><path d="M12 2l2.6 6.6L21 9.5l-5 4.4 1.6 7.1L12 17.4 6.4 21l1.6-7.1-5-4.4 6.4-.9z"/></svg>Record a short screen capture as img/sl-tool.mp4 and the tour will play it.</p></div>
+  </section>
+  <section class="block">
+    <p class="label">next steps</p>
+    <div><h2>Study it in the wild.</h2><ul class="pts"><li>A qualitative study of how people prompt across the four tasks.</li><li>Build out the prototype.</li><li>Longer-term use and observation, with quantitative measures.</li></ul></div>
+  </section>
+  <section class="block">
+    <p class="label">outcome</p>
+    <div><h2>Presented at the SLAI final showcase.</h2><a class="paper" href="#"><span><strong>Did you think that, or did AI? Mapping how people delegate thinking across everyday tasks</strong><span class="meta" style="margin:0">SLAI Output Final Project 2026, Berkman Klein Center. <b>Connie Cheng</b>, Olivia Seow, Rifaa Tajani, Jesus Barrios, Jade Nair</span></span><span class="request">view the poster</span></a></div>
+  </section>
+  <a class="next" href="beyond-anthropomorphism.html"><p class="meta">next project</p><p class="card-title">Beyond Anthropomorphism</p></a>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+</body>
+</html>

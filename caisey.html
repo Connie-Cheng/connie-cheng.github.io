@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CAiSEY | Connie Cheng</title>
+<meta name="description" content="Redesigning, and helping build, an AI voice tool that prepares business students for case discussions at more than 20 universities.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="CAiSEY | Connie Cheng">
+<meta property="og:description" content="Redesigning, and helping build, an AI voice tool that prepares business students for case discussions at more than 20 universities.">
+<meta property="og:url" content="https://connie-cheng.github.io/caisey.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
+</header>
+<main>
+  <a class="back" href="index.html#work">&larr; back to work</a>
+  <header class="p-hero">
+    <p class="meta">summer internship - columbia university - jun to aug 2026</p>
+    <h1>CAiSEY</h1>
+    <p class="thesis">Redesigning, and helping build, an AI voice tool that prepares business students for case discussions at more than 20 universities.</p>
+  </header>
+  <div class="p-media"><figure class="shot hero-shot"><img src="img/cs-instructor-after.webp" alt="CAiSEY" loading="lazy"></figure></div>
+  <dl class="facts"><div><dt>role</dt><dd>UI/UX designer &amp; full-stack software engineer</dd></div><div><dt>timeline</dt><dd>Jun &ndash; Aug 2026 (10 weeks)</dd></div><div><dt>team</dt><dd>Engineering and product leads, CAiSEY team</dd></div><div><dt>tools</dt><dd>Figma, React, shadcn/ui, Material Design 3, PostHog, GitHub</dd></div><div><dt>scope</dt><dd>Student app, instructor app, marketing site, AI features</dd></div></dl>
+
+  <section class="block">
+    <p class="label">overview</p>
+    <div><p>CAiSEY is an AI voice tool for case-study prep, deployed at over 20 universities with thousands of student users each year. Students argue a position out loud before class; instructors assign discussions and review how students reasoned.</p><div class="two cols2"><div><h3>Design</h3><ul class="pts"><li>Visual and usability overhaul of the entire platform and the marketing website.</li><li>Separate styles and style guides for the instructor dashboard, the student dashboard, and the marketing site.</li></ul></div><div><h3>Engineering</h3><ul class="pts"><li>AI suggestions for assignment creation.</li><li>Automated post-session feedback on strengths and points to improve.</li><li>A voice-agent evaluation harness for analyzing prosody across models.</li></ul></div></div><div class="stats"><div><p class="big">20+</p><p class="small">universities using CAiSEY</p></div><div><p class="big">10</p><p class="small">weeks, design through code</p></div><div><p class="big">+2.5</p><p class="small">points preferred, on a 7-point scale (instructors, n=6)</p></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">student onboarding</p>
+    <div><h2>Student onboarding, from account setup to the first voice session.</h2><p>Three moments carry the student experience. I redesigned each one, then built a click-through demo with every screen and error state to gather feedback from the team.</p><div class="tour" data-tour aria-label="Student experience"><ol class="t-list"><li><button type="button" class="t-step" data-i="0" aria-pressed="true"><span class="n">(01)</span><span class="t-title">Onboarding</span><span class="t-desc">Registration used to be one page. The new flow adds a voice demo primer, the feature students and instructors requested most last year.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="1" aria-pressed="false"><span class="n">(02)</span><span class="t-title">Dashboard</span><span class="t-desc">Consistent with the instructor side, with each assignment’s modality (voice or text) enlarged so students can parse it at a glance.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="2" aria-pressed="false"><span class="n">(03)</span><span class="t-title">Voice assignment</span><span class="t-desc">A live waveform beside CAiSEY’s state makes it obvious the app is listening. On mobile, one large circle starts and ends input.</span><i class="t-bar"></i></button></li></ol><div class="t-stage"><div class="t-screen" data-i="0"><video class="vid" src="img/cs-onboarding.mp4" poster="img/cs-onboarding.webp" autoplay muted loop playsinline aria-label="Onboarding"></video></div><div class="t-screen" data-i="1" hidden><img src="img/cs-student-after.webp" alt="Dashboard" loading="lazy"></div><div class="t-screen" data-i="2" hidden><img src="img/cs-voice.webp" alt="Voice assignment" loading="lazy"></div></div></div><h3 class="sub">Dashboard, before and after</h3><div class="ba"><div class="ba-tabs" role="group" aria-label="Compare versions"><button type="button" data-v="after" aria-pressed="true">redesign</button><button type="button" data-v="before" aria-pressed="false">previous</button></div><figure class="shot ba-v" data-v="after"><img src="img/cs-student-after.webp" alt="Student dashboard, redesign" loading="lazy"></figure><figure class="shot ba-v" data-v="before" hidden><img src="img/cs-student-before.webp" alt="Student dashboard, previous design" loading="lazy"></figure></div><p class="status"><svg class="shp" viewBox="0 0 24 24" fill="#2F9E6B" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>Onboarding prototype includes real audio; implementation in progress</p></div>
+  </section>
+  <section class="block">
+    <p class="label">instructor dashboard</p>
+    <div><h2>Instructors stopped returning after setup, so the dashboard now leads with student activity.</h2><p>Instructors manage assignments here and reach features like assignment creation and course analytics, but they seldom returned to course pages after deployment.</p><ul class="pts"><li>Discussion questions appear on hover in an adjacent card.</li><li>Voice and text previews are larger and live on the card instead of an inline dropdown.</li><li>The platform’s orange accent now means one thing: AI features.</li><li>Implemented in code.</li></ul><div class="ba"><div class="ba-tabs" role="group" aria-label="Compare versions"><button type="button" data-v="after" aria-pressed="true">redesign</button><button type="button" data-v="before" aria-pressed="false">previous</button></div><figure class="shot ba-v" data-v="after"><img src="img/cs-instructor-after.webp" alt="Instructor dashboard, redesign" loading="lazy"></figure><figure class="shot ba-v" data-v="before" hidden><img src="img/cs-instructor-before.webp" alt="Instructor dashboard, previous design" loading="lazy"></figure></div><h3 class="sub">User testing (n = 6)</h3><ul class="pts"><li>Instructors preferred the new layout by an average of 2.5 points on a 7-point Likert scale.</li><li>Several said they hadn’t realized they could click into a class for more detail before; the redesign made that clear.</li></ul></div>
+  </section>
+  <section class="block">
+    <p class="label">analytics &amp; transcripts</p>
+    <div><h2>Clearer session analytics, and transcript annotation for grading.</h2><p>Analytics used to be a single bar with labels along its length, which broke with long position titles; now they’re stacked bars with much larger submissions. The transcript view, which instructors use to inform grades, had no annotation; I designed, implemented, and shipped highlighting and notes. Across the instructor side I unified styles and checked contrast against WCAG.</p><div class="car" data-car aria-label="Instructor pages"><div class="car-track" tabindex="0"><figure class="c-item"><img src="img/cs-analytics-after.webp" alt="Assignment view: stacked-bar analytics and larger submissions" loading="lazy"><figcaption>Assignment view: stacked-bar analytics and larger submissions</figcaption></figure><figure class="c-item"><img src="img/cs-transcript.webp" alt="Transcript view with highlights and instructor notes (shipped)" loading="lazy"><figcaption>Transcript view with highlights and instructor notes (shipped)</figcaption></figure><figure class="c-item"><img src="img/cs-instructor-after.webp" alt="Course dashboard with questions on hover" loading="lazy"><figcaption>Course dashboard with questions on hover</figcaption></figure></div><div class="car-nav"><button type="button" data-d="-1" aria-label="previous">&larr;</button><span class="car-count">1 / 3</span><button type="button" data-d="1" aria-label="next">&rarr;</button></div></div><h3 class="sub">Analytics, before and after</h3><div class="ba"><div class="ba-tabs" role="group" aria-label="Compare versions"><button type="button" data-v="after" aria-pressed="true">redesign</button><button type="button" data-v="before" aria-pressed="false">previous</button></div><figure class="shot ba-v tall" data-v="after"><img src="img/cs-analytics-after.webp" alt="Assignment analytics, redesign" loading="lazy"></figure><figure class="shot ba-v" data-v="before" hidden><img src="img/cs-analytics-before.webp" alt="Assignment analytics, previous design" loading="lazy"></figure></div></div>
+  </section>
+  <section class="block">
+    <p class="label">marketing website</p>
+    <div><h2>A marketing site that plays a sample conversation above the fold.</h2><p>The site needs to explain CAiSEY and get people to try a demo. In the original, the demo sat far down the page and took several clicks to reach. Now two illustrations play a sample debate on hover, showing different positions and types of discussion, with an ASCII hover effect behind the hero.</p><figure class="shot"><video class="vid" src="img/cs-marketing.mp4" poster="img/cs-marketing.webp" autoplay muted loop playsinline aria-label="Scrolling the redesigned marketing site"></video><figcaption>The redesigned site: hover a speech bubble to hear CAiSEY take a side</figcaption></figure><div class="ba"><div class="ba-tabs" role="group" aria-label="Compare versions"><button type="button" data-v="after" aria-pressed="true">redesign</button><button type="button" data-v="before" aria-pressed="false">previous</button></div><figure class="shot ba-v tall" data-v="after"><img src="img/cs-marketing-after.webp" alt="CAiSEY marketing site, redesign" loading="lazy"></figure><figure class="shot ba-v tall" data-v="before" hidden><img src="img/cs-marketing-before.webp" alt="CAiSEY marketing site, previous design" loading="lazy"></figure></div><p>I also restructured the research and press pages: the research page was text-heavy, so I broke it up with graphics and a highlighted finding, rewrote copy for clarity, and made every page mobile-friendly.</p><div class="two"><figure class="shot "><img src="img/cs-research-page.webp" alt="Research page redesign" loading="lazy"></figure><figure class="shot "><img src="img/cs-coverage.webp" alt="Press coverage page" loading="lazy"></figure></div><p class="status"><svg class="shp" viewBox="0 0 24 24" fill="#2F9E6B" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>Implementation in progress, see <a href="https://www.caisey.me">caisey.me</a></p></div>
+  </section>
+  <section class="block">
+    <p class="label">working with the team</p>
+    <div><h2>Documented components and specs for the engineering team.</h2><figure class="shot "><img src="img/cs-handoff.webp" alt="Annotated UI notes for handoff" loading="lazy"></figure><div class="two cols2"><div><h3>Engineering integration</h3><ul class="pts"><li>Detailed, annotated UI notes with screenshots for handoff.</li><li>Helped move the React UI onto the shadcn/ui component library.</li><li>Wrote a DESIGN.md and a styling guide.</li><li>Used Material Design 3 components and Google icons in Figma.</li></ul></div><div><h3>Process</h3><ul class="pts"><li>Two weekly check-ins with the engineering and product leads, plus daily engineering standups.</li><li>Iterations tracked in Figma and GitHub; slide decks to explain key decisions.</li><li>User interviews and PostHog session recordings to validate usability.</li></ul></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">thank you</p>
+    <div><p class="thanks">Thank you to the CAiSEY team for the opportunity.</p></div>
+  </section>
+  <a class="next" href="joyuus.html"><p class="meta">next project</p><p class="card-title">Joyuus</p></a>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+</body>
+</html>

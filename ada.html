@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ada | Connie Cheng</title>
+<meta name="description" content="Instead of designing new metaphors for the same interaction, we designed the interactions that are missing.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="Ada | Connie Cheng">
+<meta property="og:description" content="Instead of designing new metaphors for the same interaction, we designed the interactions that are missing.">
+<meta property="og:url" content="https://connie-cheng.github.io/ada.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
+</header>
+<main>
+  <a class="back" href="index.html#work">&larr; back to work</a>
+  <header class="p-hero">
+    <p class="meta">class project - harvard gsd</p>
+    <h1>Ada</h1>
+    <p class="thesis">Instead of designing new metaphors for the same interaction, we designed the interactions that are missing.</p>
+  </header>
+  <div class="p-media"><div class="tile figure" style="--c:var(--leadtin);--ar:lilac"><span class="ph fig-ph">hero video or image</span></div></div>
+  <dl class="facts"><div><dt>role</dt><dd>Designer (class project, with Jessica Situ)</dd></div><div><dt>team</dt><dd>Connie Cheng, Jessica Situ</dd></div><div><dt>context</dt><dd>Class project, Harvard GSD</dd></div><div><dt>built with</dt><dd>Claude Sonnet 4 API, a canvas front end, intent classifier, fact extractor</dd></div><div><dt>tested on</dt><dd>Harvard Pigment Collection, Harvard Art Museums, Institute of Black Imagination</dd></div></dl>
+
+  <section class="block">
+    <p class="label">history</p>
+    <div><h2>Every era of computing came with a metaphor, and each one cast the user in a role.</h2><p>Before Susan Kare’s Macintosh icons (1983–84), interfaces were command lines. Her trash can and folder gave abstract functions a form people already understood. The desktop made you a worker organizing documents. iOS threw the desktop out: no file system, no cursor, just a grid of portals to single-purpose tools, which made you a consumer selecting services.</p><div class="tile figure" style="--c:var(--lilac);--ar:16/9"><span class="ph fig-ph">slides 5–9: Kare’s icons, Windows, iOS, desktop vs. iOS metaphor</span></div></div>
+  </section>
+  <section class="block">
+    <p class="label">ai metaphors</p>
+    <div><h2>AI’s metaphor is conversation, and its icons are incomplete.</h2><p>Chat implies presence (someone is there), reciprocity (it understands you), and relationship (memory, personality). The icons follow: the sparkle signals magic without saying what the AI does; the orb and the wave say “listening”; the robot, the most honest, fell out of fashion. Each primes a relational stance before any interaction happens.</p><div class="tile figure" style="--c:var(--sky);--ar:16/9"><span class="ph fig-ph">slides 10–12: avatar, sparkle, orb, wave, and the icon matrix</span></div><p>We mapped possible AI icons on two axes, <em>mechanistic transparency</em> (opaque to legible) and <em>epistemic honesty</em> (certain to uncertain), against a brief: “design an interface that rewards depth of understanding instead of speed.”</p></div>
+  </section>
+  <section class="block">
+    <p class="label">problem</p>
+    <div><h2>An icon is only as meaningful as the interaction it points to.</h2><p>A gear points to inner workings, a trash can to discarding, a folder to filing away. What would a good AI icon point to? Today there is essentially one gesture: prompt and accept. Generating (brainstorming, exploring) and revising (refining, preserving intent) are cognitively distinct, and neither has its own interaction.</p><div class="tile figure" style="--c:var(--leadtin);--ar:16/9"><span class="ph fig-ph">slides 14–16: “what would a good AI icon point to?” and “interactions are missing”</span></div></div>
+  </section>
+  <section class="block">
+    <p class="label">ada</p>
+    <div><h2>Built for iteration, context, and feedback.</h2><p>Ada splits work with AI into generating and revising, and gives each its own tools on a shared canvas. We tested it on three real past projects so the interactions had to hold up against messy, specific work.</p></div>
+  </section>
+  <section class="block">
+    <p class="label">generating</p>
+    <div><h2>Making the model’s context visible, reusable, and clarified up front.</h2><ol class="nums"><li><span class="n">(01)</span><h3>Context windows</h3><p>A live panel shows what the model is working from (system prompt, your profile, canvas cards, conversation) and how full the window is, before anything gets silently compacted.</p></li><li><span class="n">(02)</span><h3>Prompt blocks</h3><p>Reusable blocks (context, instruction, format, constraint) replace instructions you’d otherwise retype, like “don’t change anything I didn’t mention.”</p></li><li><span class="n">(03)</span><h3>Clarifying questionnaire</h3><p>Before generating, Ada asks a few questions (“what are you trying to make?”); a small rocket builds with each answer.</p></li></ol><div class="car" data-car aria-label="Generating"><div class="car-track" tabindex="0"><figure class="c-item"><div class="tile" style="--c:var(--lilac);--ar:16/10"><span class="ph fig-ph">slide 28: context panel</span></div><figcaption>slide 28: context panel</figcaption></figure><figure class="c-item"><div class="tile" style="--c:var(--lilac);--ar:16/10"><span class="ph fig-ph">slide 30: prompt blocks</span></div><figcaption>slide 30: prompt blocks</figcaption></figure><figure class="c-item"><div class="tile" style="--c:var(--lilac);--ar:16/10"><span class="ph fig-ph">slide 31: clarifying questionnaire</span></div><figcaption>slide 31: clarifying questionnaire</figcaption></figure></div><div class="car-nav"><button type="button" data-d="-1" aria-label="previous">&larr;</button><span class="car-count">1 / 3</span><button type="button" data-d="1" aria-label="next">&rarr;</button></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">system</p>
+    <div><h2>One message, four sources, three side effects.</h2><p>When you hit send, Ada assembles a system prompt from four live sources (canvas cards, your profile, project context, and conversation history) and calls Claude Sonnet 4. In parallel, a cheap intent classifier decides whether to mount a text card or a UI explorer on the canvas; a fact extractor writes anything you disclose about yourself back into your profile; and after the response, a question surfacer pulls out clarifying questions and spawns the questionnaire card. The context panel shows exactly what was sent.</p><figure class="shot"><div class="tile" style="--c:var(--leadtin);--ar:16/9"><span class="ph fig-ph">slide 29: system pipeline</span></div></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">revising</p>
+    <div><h2>Branch, compare, and keep what’s working.</h2><ol class="nums"><li><span class="n">(01)</span><h3>Exploring</h3><p>Variations sit side by side, so you can see the range before you choose.</p></li><li><span class="n">(02)</span><h3>Refining</h3><p>Reflow from any branch or branch further, without losing the original.</p></li><li><span class="n">(03)</span><h3>Locking</h3><p>Pin what must not change, so revisions can’t quietly break it.</p></li></ol><div class="car" data-car aria-label="Revising"><div class="car-track" tabindex="0"><figure class="c-item"><div class="tile" style="--c:var(--lilac);--ar:16/10"><span class="ph fig-ph">slides 32–34: exploring and refining</span></div><figcaption>slides 32–34: exploring and refining</figcaption></figure><figure class="c-item"><div class="tile" style="--c:var(--lilac);--ar:16/10"><span class="ph fig-ph">slide 35: locking</span></div><figcaption>slide 35: locking</figcaption></figure></div><div class="car-nav"><button type="button" data-d="-1" aria-label="previous">&larr;</button><span class="car-count">1 / 2</span><button type="button" data-d="1" aria-label="next">&rarr;</button></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">demo</p>
+    <div><h2>Ada on a real archive.</h2><figure class="shot"><div class="tile" style="--c:var(--sky);--ar:16/9"><span class="ph fig-ph">demo: Ada on the Harvard Pigment Collection (indigo naming systems)</span></div></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">future steps</p>
+    <div><h2>Open questions we’re still working on.</h2><ul class="pts"><li>How might we specify preference?</li><li>How might we prototype interaction itself?</li><li>What does collaboration really entail? Designing further for revision.</li><li>Modelling roles and stakes.</li></ul></div>
+  </section>
+  <a class="next" href="caisey.html"><p class="meta">next project</p><p class="card-title">CAiSEY</p></a>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+</body>
+</html>

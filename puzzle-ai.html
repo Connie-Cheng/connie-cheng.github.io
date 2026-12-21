@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Puzzle AI | Connie Cheng</title>
+<meta name="description" content="A thinking canvas that helps creative thinkers turn scattered fragments into clear direction.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="Puzzle AI | Connie Cheng">
+<meta property="og:description" content="A thinking canvas that helps creative thinkers turn scattered fragments into clear direction.">
+<meta property="og:url" content="https://connie-cheng.github.io/puzzle-ai.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
+</header>
+<main>
+  <a class="back" href="index.html#work">&larr; back to work</a>
+  <header class="p-hero">
+    <p class="meta">project + siggraph 2026 poster - oct to dec 2025</p>
+    <h1>Puzzle AI</h1>
+    <p class="thesis">A thinking canvas that helps creative thinkers turn scattered fragments into clear direction.</p>
+  </header>
+  <div class="p-media"><figure class="shot hero-shot"><video src="img/pz-overview.mp4" poster="img/pz-overview.webp" autoplay muted loop playsinline aria-label="Puzzle AI: a puzzle session on the canvas"></video></figure></div>
+  <dl class="facts"><div><dt>role</dt><dd>Conceptual lead, designer &amp; developer; owned the mascot and the puzzling system</dd></div><div><dt>skills</dt><dd>Concept development, product design, interactive prototyping, user research &amp; testing, front-end development</dd></div><div><dt>timeline</dt><dd>Oct &ndash; Dec 2025</dd></div><div><dt>tools</dt><dd>Figma, Cursor, Adobe Creative Suite</dd></div><div><dt>team</dt><dd>Kida Huang, May Choy, Yutong Wang, Sydney Nguyen</dd></div></dl>
+  <dl class="claims"><div><dt>contribution</dt><dd>We propose a reflective canvas that replaces linear prompting with a spatial puzzle around one central question, grounded in a survey of 60+ creative practitioners.</dd></div><div><dt>limits</dt><dd>A small moderated study with freelance designers showed its value for clarity and where the interactions confused people. The next step is a longer field deployment on real projects.</dd></div></dl>
+
+  <section class="block">
+    <p class="label">overview</p>
+    <div><h2>The hard part isn&rsquo;t generating ideas. It&rsquo;s making sense of them.</h2><p>Early brainstorming means collecting fragments: visual references, notes, images, and half-formed thoughts. Moving from those fragments to a coherent direction is hard, and it’s poorly supported by existing creative tools or text-based AI chat.</p><p>Puzzle AI helps people converge on a direction through interaction rather than linear prompts.</p><p>A survey of 60+ creative people pointed to the gap between collecting and converging:</p><ol class="nums"><li><span class="n">(01)</span><h3>Motivation</h3><p>78% capture ideas mainly to make sense of their own thoughts.</p></li><li><span class="n">(02)</span><h3>Need</h3><p>43% said connecting ideas visually would help most, well ahead of any other option.</p></li><li><span class="n">(03)</span><h3>Pain point</h3><p>“I have too many thoughts but can’t organize them” was the most common struggle.</p></li></ol></div>
+  </section>
+  <section class="block">
+    <p class="label">walkthrough</p>
+    <div><h2>Designing a matcha café brand, start to finish.</h2><p>Imagine you’re a brand designer asked to find a direction for a new matcha café: the vibe, mood, story, maybe a name or logo.</p><figure class="shot" style="margin:0 0 28px"><video src="img/pz-walk-intro.mp4" poster="img/pz-walk-intro.webp" autoplay muted loop playsinline aria-label="The matcha café brief"></video></figure><div class="tour" data-tour aria-label="Puzzle AI walkthrough"><ol class="t-list"><li><button type="button" class="t-step" data-i="0" aria-pressed="true"><span class="n">(01)</span><span class="t-title">Onboard</span><span class="t-desc">You write your project aim, which becomes context for the agent.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="1" aria-pressed="false"><span class="n">(02)</span><span class="t-title">Add fragments</span><span class="t-desc">You drop in thoughts about matcha and a few reference images.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="2" aria-pressed="false"><span class="n">(03)</span><span class="t-title">Start a puzzle session</span><span class="t-desc">When you have enough, the agent poses a question that opens a possible direction.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="3" aria-pressed="false"><span class="n">(04)</span><span class="t-title">Puzzle</span><span class="t-desc">Four quadrants (form, motion, expression, function) offer four perspectives. Dragging one reveals pieces built from your own fragments.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="4" aria-pressed="false"><span class="n">(05)</span><span class="t-title">End and repeat</span><span class="t-desc">Puzzle AI synthesizes the pieces into a direction. Back on the canvas, you can add more and start again.</span><i class="t-bar"></i></button></li></ol><div class="t-stage"><div class="t-screen" data-i="0"><video src="img/pz-walk-1.mp4" poster="img/pz-walk-1.webp" muted loop playsinline preload="metadata" aria-label="Onboard"></video></div><div class="t-screen" data-i="1" hidden><video src="img/pz-walk-2.mp4" poster="img/pz-walk-2.webp" muted loop playsinline preload="metadata" aria-label="Add fragments"></video></div><div class="t-screen" data-i="2" hidden><video src="img/pz-walk-3.mp4" poster="img/pz-walk-3.webp" muted loop playsinline preload="metadata" aria-label="Start a puzzle session"></video></div><div class="t-screen" data-i="3" hidden><video src="img/pz-walk-4.mp4" poster="img/pz-walk-4.webp" muted loop playsinline preload="metadata" aria-label="Puzzle"></video></div><div class="t-screen" data-i="4" hidden><img src="img/pz-canvas.webp" alt="End and repeat" loading="lazy"></div></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">system design</p>
+    <div><h2>I was the conceptual lead, a designer, and a developer on Puzzle AI.</h2><p>The puzzling system (how pieces, the grid, quadrants, and the central question work together) and the mascot are my design, and I built front-end features of the app. The sections below walk through how it came together.</p><ol class="nums"><li><span class="n">(01)</span><h3>Information architecture</h3><p>From onboarding to the puzzle session.</p></li><li><span class="n">(02)</span><h3>Interaction flows</h3><p>Every state, from a blank canvas to a finished puzzle.</p></li><li><span class="n">(03)</span><h3>Visual system and mascot</h3><p>A language built from puzzle pieces.</p></li></ol></div>
+  </section>
+  <section class="block">
+    <p class="label">information architecture</p>
+    <div><h2>How the core features are organized, from onboarding to the puzzle session.</h2><figure class="shot tall"><img src="img/pz-ia.webp" alt="Information architecture of Puzzle AI" loading="lazy"><figcaption>Home canvas, toolbar, mascot, and the puzzle session board with four quadrants (form, motion, expression, function)</figcaption></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">interaction flows</p>
+    <div><h2>From a blank canvas to a finished puzzle.</h2><p>Every state, flow, and hand-off: adding text and images, starting a session, the loading moment, choosing a direction card, assembling the puzzle, and returning to the canvas.</p><figure class="shot tall"><img src="img/pz-flows.webp" alt="Interaction flows from default canvas to completed puzzle" loading="lazy"><figcaption>Interaction flows, default canvas to completed puzzle</figcaption></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">visual design</p>
+    <div><h2>A visual system built from puzzle pieces.</h2><p>Pieces snap to a grid (90 × 90 minimum, up to four cells in either direction), every corner shares one 8px radius, and the central question sits on a dark card so it anchors the board. Colors were chosen with my teammates.</p><p class="mine"><span>my part</span>I designed the puzzling system: how pieces, the grid, and the central question fit together into one board.</p><div class="car" data-car aria-label="Style guides"><div class="car-track" tabindex="0"><figure class="c-item"><img src="img/pz-piece-guide.webp" alt="Puzzle piece and central piece" loading="lazy"><figcaption>Puzzle piece and central piece</figcaption></figure><figure class="c-item"><img src="img/pz-icon-guide.webp" alt="Icons, buttons, corners, and click states" loading="lazy"><figcaption>Icons, buttons, corners, and click states</figcaption></figure><figure class="c-item"><img src="img/pz-fragment-guide.webp" alt="Image fragments, note fragments, and tags" loading="lazy"><figcaption>Image fragments, note fragments, and tags</figcaption></figure><figure class="c-item"><img src="img/pz-neutrals.webp" alt="Neutral palette for the canvas" loading="lazy"><figcaption>Neutral palette for the canvas</figcaption></figure><figure class="c-item"><img src="img/pz-saturated.webp" alt="Saturated palette: saturation steps down as brightness steps up" loading="lazy"><figcaption>Saturated palette: saturation steps down as brightness steps up</figcaption></figure></div><div class="car-nav"><button type="button" data-d="-1" aria-label="previous">&larr;</button><span class="car-count">1 / 5</span><button type="button" data-d="1" aria-label="next">&rarr;</button></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">mascot</p>
+    <div><h2>One friendly character as the entry point to the agents.</h2><p>Puzzle AI runs on a three-tier multi-agent system: input context that precomputes in the background, an orchestration layer that routes each request, and specialists plus a generation pipeline for each task. The mascot is the single place people start a conversation with it, reflecting the puzzle pieces in the interface, with a small talking animation.</p><figure class="shot "><img src="img/pz-agents.webp" alt="Multi-agent architecture: input context, orchestrator, execution specialists, generation pipeline" loading="lazy"><figcaption>Input context, orchestration, and execution specialists</figcaption></figure><p class="mine"><span>my part</span>I designed the mascot.</p><figure class="shot "><img src="img/pz-mascot.webp" alt="Mascot default and hovered states" loading="lazy"><figcaption>Default and hovered</figcaption></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">user study</p>
+    <div><h2>Freelance designers tried the same prompt, with and without Puzzle AI.</h2><p>Participants ideated the way they normally would, then repeated the task with the prototype. We looked at how their sense-making changed and collected impressions of clarity, usability, and value.</p><figure class="shot "><img src="img/pz-study.webp" alt="Study design: baseline process, Puzzle AI process, post-task reflection" loading="lazy"></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">key insights</p>
+    <div><h2>What we learned.</h2><div class="insights"><div><figure class="shot "><img src="img/pz-love.webp" alt="Insight: what users love" loading="lazy"></figure><p class="label" style="margin:10px 0 4px">what users love</p><h3>Clarity, focus, and emotional relief.</h3><ul class="pts"><li>“Helped me organize ideas and see connections quickly.” (User 2)</li><li>The puzzle, canvas, and mascot metaphor was universally loved.</li><li>Highest ratings for clarity, enjoyment, and trust.</li></ul></div><div><figure class="shot "><img src="img/pz-struggle.webp" alt="Insight: where users struggle" loading="lazy"></figure><p class="label" style="margin:10px 0 4px">where users struggle</p><h3>How to start, and how the puzzle works.</h3><ul class="pts"><li>Onboarding felt hidden; the first step was unclear.</li><li>Anchor and attachment logic wasn’t obvious; text ran long.</li><li>Everyone wanted undo, zoom, and layers like Figma or Miro.</li></ul></div><div><figure class="shot "><img src="img/pz-next.webp" alt="Insight: what users want next" loading="lazy"></figure><p class="label" style="margin:10px 0 4px">what users want next</p><h3>More visible, guided, and controllable.</h3><ul class="pts"><li>Put puzzle pieces on the main canvas.</li><li>Let people revisit past sessions.</li><li>Give the mascot a purpose and a name; show “why this puzzle.”</li></ul></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">outcome</p>
+    <div><h2>Presented as a poster at SIGGRAPH.</h2><a class="paper" href="https://doi.org/10.1145/3799825.3818728"><span><strong>Puzzle: A Reflective AI Interface for Convergent Creative Thinking</strong><span class="meta" style="margin:0">SIGGRAPH Posters ’26, Los Angeles. Chung-Ta Huang*, <b>Connie Cheng</b>*, Yutong Wang, May Choy, Sydney Nguyen (* equal contribution)</span></span><span class="request">read the paper</span></a></div>
+  </section>
+  <a class="next" href="caisey.html"><p class="meta">next project</p><p class="card-title">CAiSEY</p></a>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+</body>
+</html>

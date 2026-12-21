@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WECode 2025 | Connie Cheng</title>
+<meta name="description" content="An invited talk at WECode 2025 on an AI knitting design tool that turns natural language into manufacturable knit patterns and machine code.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="WECode 2025 | Connie Cheng">
+<meta property="og:description" content="An invited talk at WECode 2025 on an AI knitting design tool that turns natural language into manufacturable knit patterns and machine code.">
+<meta property="og:url" content="https://connie-cheng.github.io/wecode.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html" aria-current="page">about</a></li></ul></nav>
+</header>
+<main>
+  <a class="back" href="about.html">&larr; back to about</a>
+  <header class="p-hero">
+    <p class="meta">invited talk - wecode @ harvard - february 2025</p>
+    <h1>WECode 2025</h1>
+    <p class="thesis">An AI-powered knitting design tool that translates natural language into manufacturable knit patterns and machine code for smart textile fabrication.</p>
+  </header>
+  <div class="p-media"><figure class="shot hero-shot tall"><img src="img/wc-badge.webp" alt="WECode Conference at Harvard 2025 speaker badge on a page of handwritten notes" loading="lazy"></figure></div>
+  <dl class="facts"><div><dt>role</dt><dd>Invited speaker</dd></div><div><dt>event</dt><dd>WECode, Harvard&rsquo;s conference for undergraduate women in computer science</dd></div><div><dt>timeline</dt><dd>February 2025, two days</dd></div><div><dt>built on</dt><dd>Textile pattern generation for an MIT Generative AI research grant, 2024</dd></div></dl>
+
+  <section class="block">
+    <p class="label">the talk</p>
+    <div><h2>From a sentence to a swatch.</h2><p>I presented an AI-powered knitting design tool: you describe a pattern in natural language, and it produces a knit pattern that a machine can actually make, along with the machine code to make it. It builds on the textile pattern generation work I did for an MIT Generative AI research grant in 2024.</p><p>It was lovely interacting with undergrads from around the country!</p></div>
+  </section>
+  <section class="block">
+    <p class="label">the pipeline</p>
+    <div><h2>Natural language in, machine code out.</h2><p>A pattern passes through four file formats before it becomes fabric: KnitScript (.ks), a high-level language like Python or JavaScript; Knitout (.k), generic machine movements, similar to G-code for 3D printers; KnitPaint (.dat), machine-specific instructions that look like pixel art; and compiled .000 files with the config headers for our 15G Shima Seiki WholeGarment machine. Then, if the machine behaves, a knitted swatch.</p><figure class="shot"><img src="img/wc-knitscript.webp" alt="KnitScript workflow: .ks, .k, .dat, .000 files, then a knitted swatch" loading="lazy"><figcaption>The KnitScript workflow.</figcaption></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">bed transfers</p>
+    <div><h2>Every stitch is a move between two needle beds.</h2><p>Knit and purl, cables, and colorwork like double jacquard and bird&rsquo;s-eye jacquard all come down to which bed each stitch sits on, and when it transfers.</p><figure class="shot"><img src="img/wc-bed-transfer.webp" alt="Bed transfer operations for knit/purl, double jacquard, and bird's-eye jacquard" loading="lazy"><figcaption>Bed transfer operations: knit/purl and colorwork.</figcaption></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">swatch</p>
+    <div><h2>A heart, from pattern to fabric.</h2><p>The pattern was converted with KnitScript, using transfer planning with knit and purl as the front and back bed, then knit on the machine.</p><figure class="shot"><img src="img/wc-heart.webp" alt="A heart pattern in KnitPaint beside the knitted swatch" loading="lazy"><figcaption>The KnitPaint pattern and the knitted swatch.</figcaption></figure><p style="margin-top:24px">Related: <a href="https://mit-genai.pubpub.org/pub/nz0prx2u/release/2">Generative AI for Textile Engineering: Blending Tradition and Functionality Through Lace</a>, <i>An MIT Exploration of Generative AI</i>, MIT Press, 2024.</p></div>
+  </section>
+  <a class="next" href="about.html"><p class="meta">back to</p><p class="card-title">About</p></a>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+</body>
+</html>

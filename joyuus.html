@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joyuus | Connie Cheng</title>
+<meta name="description" content="Building a system for diverse, consistent AI illustration, and studying whether new mothers would trust it.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="Joyuus | Connie Cheng">
+<meta property="og:description" content="Building a system for diverse, consistent AI illustration, and studying whether new mothers would trust it.">
+<meta property="og:url" content="https://connie-cheng.github.io/joyuus.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
+</header>
+<main>
+  <a class="back" href="index.html#work">&larr; back to work</a>
+  <header class="p-hero">
+    <p class="meta">summer internship - ai + user research - 3 months</p>
+    <h1>Joyuus</h1>
+    <p class="thesis">Training LoRAs and building ControlNet pipelines in Stable Diffusion for diverse, consistent illustration, then studying whether new mothers would trust it.</p>
+  </header>
+  <div class="p-media"><figure class="shot hero-shot"><img src="img/jy-hero.webp" alt="Midjourney experiments: illustrations of new motherhood across emotions and identities" loading="lazy"></figure></div>
+  <dl class="facts"><div><dt>role</dt><dd>AI + user research intern</dd></div><div><dt>timeline</dt><dd>3 months</dd></div><div><dt>company</dt><dd>Joyuus, a postpartum depression support platform</dd></div><div><dt>methods</dt><dd>Stable Diffusion, ControlNet, LoRA training, Midjourney, survey design, literature review</dd></div><div><dt>managers</dt><dd>Kristen Merz, Lisa Marceau</dd></div></dl>
+
+  <section class="block">
+    <p class="label">context</p>
+    <div><h2>Representative images of new motherhood were hard to find.</h2><p>Joyuus supports women in the months after giving birth. The platform publishes content about sensitive topics in new motherhood, and finding representative images was a constant problem.</p><p>My role was to develop a system for creating high-quality, diverse illustrations in a consistent style. The work produced three outputs that shaped the company’s visual direction.</p></div>
+  </section>
+  <section class="block">
+    <p class="label">three outputs</p>
+    <div><div class="insights"><div><figure class="shot"><img src="img/jy-out-sd.webp" alt="Stable Diffusion output: a mother beside a giant cracked vase" loading="lazy"></figure><h3>Stable Diffusion research</h3><p>ControlNet plus a LoRA trained on a custom dataset, for fine-grained control over generation.</p></div><div><figure class="shot"><img src="img/jy-out-flow.webp" alt="Midjourney settings used in the prompting guide" loading="lazy"></figure><h3>Prompting guide</h3><p>An internal tool teaching colleagues how to prompt, use sample images, and regenerate.</p></div><div><figure class="shot tall"><img src="img/jy-out-sentiment.webp" alt="An AI-generated illustration with a disclosure note beneath it" loading="lazy"></figure><h3>User sentiment</h3><p>Best practices for AI image disclosure, plus survey questions for a test group of 200 new mothers.</p></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">dataset + lora</p>
+    <div><h2>A style library built to reduce representational bias.</h2><p>I built a structured style library from licensed stock images, systematically varying composition, lighting, and artistic technique, and used ControlNet to control pose, structure, and spatial consistency. I designed and refined prompts across racial and cultural identities, family compositions, and emotional contexts, with a custom LoRA to improve character fidelity.</p><figure class="shot"><img src="img/jy-dataset.webp" alt="Inference job and dataset of licensed style references" loading="lazy"><figcaption>The style library and a Stable Diffusion inference job.</figcaption></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">prompting spellbook</p>
+    <div><h2>Helping a whole team prompt with confidence.</h2><p>I wrote an internal “spellbook” for Midjourney: a map of the feature space, terminology, and worked examples showing how specific controls, parameters, and style references change the output, plus guidance for troubleshooting. I also designed a decision-and-recovery flowchart that helped teams experiment faster; the diagram itself stays internal per company policy.</p></div>
+  </section>
+  <section class="block">
+    <p class="label">user sentiment</p>
+    <div><h2>Would new mothers trust AI imagery?</h2><p>I reviewed government and research sources on AI disclosure and public reaction to AI visuals in campaigns by organizations like Amnesty International and Levi’s, then wrote interview and survey questions to assess new mothers’ trust in AI content.</p><div class="car one" data-car aria-label="User sentiment research"><div class="car-track" tabindex="0"><figure class="c-item"><img src="img/jy-sentiment-1.webp" alt="Formatting disclosure: labels and badges for AI-generated images" loading="lazy"><figcaption>Formatting disclosure: labels and badges for AI-generated images</figcaption></figure><figure class="c-item"><img src="img/jy-sentiment-2.webp" alt="Overview: transparency, misrepresentation, intellectual property, and employment" loading="lazy"><figcaption>Overview: transparency, misrepresentation, intellectual property, and employment</figcaption></figure><figure class="c-item"><img src="img/jy-sentiment-3.webp" alt="Survey proposal: gauging new mothers’ sentiment toward AI-generated content" loading="lazy"><figcaption>Survey proposal: gauging new mothers’ sentiment toward AI-generated content</figcaption></figure><figure class="c-item"><img src="img/jy-sentiment-4.webp" alt="Other questions: use cases, content organization, and onboarding" loading="lazy"><figcaption>Other questions: use cases, content organization, and onboarding</figcaption></figure></div><div class="car-nav"><button type="button" data-d="-1" aria-label="previous">&larr;</button><span class="car-count">1 / 4</span><button type="button" data-d="1" aria-label="next">&rarr;</button></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">thank you</p>
+    <div><p class="thanks">Thank you to my managers, Kristen Merz and Lisa Marceau, for the opportunity and their guidance.</p></div>
+  </section>
+  <a class="next" href="lumia.html"><p class="meta">next project</p><p class="card-title">LUMIA</p></a>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+</body>
+</html>

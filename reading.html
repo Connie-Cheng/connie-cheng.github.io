@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Reading list | Connie Cheng</title>
+<meta name="description" content="Papers, books, and links Connie Cheng has been reading, mapped by topic.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="Reading list | Connie Cheng">
+<meta property="og:description" content="Papers, books, and links Connie Cheng has been reading, mapped by topic.">
+<meta property="og:url" content="https://connie-cheng.github.io/reading.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+<link rel="stylesheet" href="reading.css?v=11">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html" aria-current="page">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
+</header>
+<main class="rl" data-view="map">
+  <aside class="rl-side">
+    <div class="rl-pad">
+      <p class="rl-crumb"><a href="writing.html">writing</a> / reading list</p>
+      <h1>What I read this year</h1>
+      <p class="rl-intro">Papers, books, and a few blog posts, sorted roughly by what they&rsquo;re about. My favorites were <i>Metaphors We Live By</i> and the GUMs paper.</p>
+      <div class="rl-search">
+        <label for="rl-q" class="vh">Search the reading list</label>
+        <input id="rl-q" type="search" autocomplete="off" spellcheck="false" placeholder="a title, an author, an idea">
+        <kbd aria-hidden="true">/</kbd>
+        <button type="button" class="rl-clear" aria-label="Clear search">&times;</button>
+        <span class="rl-count" aria-live="polite">143</span>
+      </div>
+      <ul class="rl-results" hidden></ul>
+      <div class="rl-kws" role="group" aria-label="Keywords"></div>
+      <div class="rl-detail" aria-live="polite">
+        <div class="rl-empty">
+          <p>pick a paper<br>to see the details</p>
+          <svg class="arrow" viewBox="0 0 86 56" aria-hidden="true"><path d="M4 44C22 50 44 44 56 30S70 10 80 8"/><path d="M70 5l10 3-5 9"/></svg>
+        </div>
+      </div>
+      <ul class="rl-legend" aria-label="Legend">
+        <li><i class="mk s-p" style="--d:#6F6C66"></i>paper</li>
+        <li><i class="mk s-b" style="--d:#6F6C66"></i>book</li>
+        <li><i class="mk s-w" style="--d:#6F6C66"></i>link / tool</li>
+        <li><i class="mk s-f" style="--d:#6F6C66"><svg viewBox="0 0 20 20"><path d="M10 1.5l2.2 5.6 6 .5-4.6 3.9 1.4 5.9L10 14.3l-5 3.1 1.4-5.9L1.8 7.6l6-.5z"/></svg></i>favorite</li>
+        <li><i class="mk s-n" style="--d:#6F6C66"></i>reading notes</li>
+        <li><i class="mk s-p on" style="--d:#E5482A"></i>selected</li>
+      </ul>
+      <p class="rl-ask">Would love to learn what papers you really like. <a href="mailto:conch@stanford.edu?subject=A%20paper%20you%20might%20like">Send me one</a>.<br>Cheers to reading more papers next year &#xFF61;&#xFF65;:*:&#xFF65;&#xFF9F;&#9734;</p>
+    </div>
+  </aside>
+  <section class="rl-mapwrap" aria-label="Map of the reading list">
+    <div class="rl-page">
+      <div class="rl-map"></div>
+      <div class="rl-sheets" hidden></div>
+      <div class="rl-top">
+        <div class="rl-views" role="group" aria-label="View"><button type="button" data-view-btn="map" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="3.5" cy="8" r="2"/><circle cx="12.5" cy="3.5" r="2"/><circle cx="12.5" cy="12.5" r="2"/><path d="M5.5 8C8 8 8 3.5 10.5 3.5M5.5 8C8 8 8 12.5 10.5 12.5"/></svg>map</button><button type="button" data-view-btn="sheet" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 3.5h12M2 8h12M2 12.5h12"/></svg>list</button></div>
+        <div class="rl-zoom"><button type="button" class="rl-zout" aria-label="Zoom out">&minus;</button><button type="button" class="rl-zin" aria-label="Zoom in">+</button></div>
+      </div>
+    </div>
+    <nav class="rl-tabs" aria-label="Topics"></nav>
+    <div class="rl-bar">
+      <span class="rl-bar-l">click a topic to read it &middot; drag to wander &middot; &larr; &rarr; next topic</span>
+      <button type="button" class="rl-all">overview</button>
+      <span class="rl-bar-r"><span class="rl-where">overview</span><button type="button" class="rl-prev" aria-label="Previous topic">&#9664;</button><button type="button" class="rl-next" aria-label="Next topic">&#9654;</button></span>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+<script src="reading.js?v=8"></script>
+</body>
+</html>

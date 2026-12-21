@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Explanation Playground | Connie Cheng</title>
+<meta name="description" content="Do we explain differently across topics? 1,200 expert answers broken into building blocks, and a playground for building your own.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Connie Cheng">
+<meta property="og:title" content="Explanation Playground | Connie Cheng">
+<meta property="og:description" content="Do we explain differently across topics? 1,200 expert answers broken into building blocks, and a playground for building your own.">
+<meta property="og:url" content="https://connie-cheng.github.io/explanation-playground.html">
+<meta property="og:image" content="https://connie-cheng.github.io/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect x='3' y='3' width='10' height='10' fill='%23E5482A'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=Inter+Tight:wght@400;500;600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=53">
+</head>
+<body>
+<header class="nav">
+  <a class="expand" href="index.html" aria-label="Connie Cheng, home">c<span>onnie </span>c<span>heng</span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current="page">work</a></li><li><a href="lab.html">playground</a></li><li><a href="writing.html">writing</a></li><li><a href="about.html">about</a></li></ul></nav>
+</header>
+<main>
+  <a class="back" href="index.html#work">&larr; back to work</a>
+  <header class="p-hero">
+    <p class="meta">visualization research - mit, with prof. ben fry - jan to may 2025</p>
+    <h1>Explanation Playground</h1>
+    <p class="thesis">Do we explain differently across topics? 1,200 expert answers broken into building blocks, and a playground for building your own.</p>
+  </header>
+  <div class="p-media"><figure class="shot hero-shot"><video class="vid" src="img/ep-branch.mp4" poster="img/ep-branch.webp" autoplay muted loop playsinline aria-label="Explanation Playground"></video></figure></div>
+  <dl class="facts"><div><dt>role</dt><dd>Data curation, analysis, design, and front-end development</dd></div><div><dt>advisor</dt><dd>Prof. Ben Fry, MIT</dd></div><div><dt>timeline</dt><dd>Jan – May 2025</dd></div><div><dt>dataset</dt><dd>1,200+ Stack Exchange Q&amp;A pairs, 12 topics, 30+ block types</dd></div><div><dt>tools</dt><dd>Python, Colab, LLM annotation pipeline, JavaScript</dd></div></dl>
+  <dl class="claims"><div><dt>contribution</dt><dd>We show that explanation structure differs by domain: philosophy answers run longest, math uses the widest range of blocks, and physics leans on analogy.</dd></div><div><dt>limits</dt><dd>One source (Stack Exchange), annotated by an AI pipeline. We haven’t yet tested whether an explanation’s structure changes how well people understand it.</dd></div></dl>
+
+  <section class="block">
+    <p class="label">question</p>
+    <div><h2>Do we explain differently across topics?</h2><p>A good explanation of a proof doesn’t look like a good explanation of a recipe. I wanted to see that difference directly: what explanations are made of, how the parts are ordered, and whether each field has its own habits.</p><figure class="shot "><img src="img/ep-question.webp" alt="Research question: twelve topics, about 100 Q&A pairs each, 30+ building blocks" loading="lazy"></figure></div>
+  </section>
+  <section class="block">
+    <p class="label">method</p>
+    <div><h2>From forum answers to building blocks.</h2><ol class="nums"><li><span class="n">(01)</span><h3>Curate</h3><p>I collected 1,200+ high-quality question–answer pairs from twelve Stack Exchange communities, about 100 per topic, and compiled them into a JSONL dataset.</p></li><li><span class="n">(02)</span><h3>Annotate</h3><p>An AI annotation workflow decomposed each answer into its explanatory elements (definitions, examples, analogies, procedures, claims, caveats, and more), giving 30+ block types.</p></li><li><span class="n">(03)</span><h3>Analyze</h3><p>In Colab, I modeled the distribution and co-occurrence of these reasoning primitives to get a quantitative picture of how explanations are built.</p></li></ol></div>
+  </section>
+  <section class="block">
+    <p class="label">findings</p>
+    <div><h2>Each field has a recognizable shape.</h2><div class="stats"><div><p class="big">~8</p><p class="small">blocks in an average explanation</p></div><div><p class="big">9–10+</p><p class="small">blocks in philosophy and psychology, the longest</p></div><div><p class="big">5–7</p><p class="small">blocks in cooking and graphic design, the shortest</p></div></div><div class="seqs"><div><span class="seq-label">math</span><span style="--c:#1F77B4">definition</span><span style="--c:#FF7F0E">explanation</span><span style="--c:#2CA02C">procedure</span><span style="--c:#D62728">example</span></div><div><span class="seq-label">philosophy</span><span style="--c:#9467BD">claim</span><span style="--c:#8C564B">elaboration</span><span style="--c:#E377C2">qualification</span></div><div><span class="seq-label">cooking</span><span style="--c:#7F7F7F">context</span><span style="--c:#BCBD22">classification</span><span style="--c:#17BECF">caveat</span></div></div><p class="ba-cap">Some topics follow consistent sequences of blocks.</p><ol class="nums"><li><span class="n">(01)</span><h3>Math is the most varied</h3><p>It used the widest range of block types of any topic.</p></li><li><span class="n">(02)</span><h3>Physics shows its work visually</h3><p>It led all topics in visual description and in analogies.</p></li><li><span class="n">(03)</span><h3>Graphic design is procedural</h3><p>It had the highest share of step-by-step procedures.</p></li></ol><div class="car" data-car aria-label="Findings"><div class="car-track" tabindex="0"><figure class="c-item"><img src="img/ep-insights.webp" alt="Summary of insights" loading="lazy"><figcaption>Summary of insights</figcaption></figure><figure class="c-item"><img src="img/ep-top-blocks.webp" alt="Most common blocks by community" loading="lazy"><figcaption>Most common blocks by community</figcaption></figure></div><div class="car-nav"><button type="button" data-d="-1" aria-label="previous">&larr;</button><span class="car-count">1 / 2</span><button type="button" data-d="1" aria-label="next">&rarr;</button></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">analysis tab</p>
+    <div><h2>Explore the dataset yourself.</h2><p>The first tab of the tool opens the analysis to anyone. You can switch between chart views of block frequency by topic, filter by block type, and pull up random questions to see a real answer broken down, block by block.</p><div class="car" data-car aria-label="Analysis tab"><div class="car-track" tabindex="0"><figure class="c-item"><video class="vid" src="img/ep-charts.mp4" poster="img/ep-charts.webp" autoplay muted loop playsinline aria-label="Chart views: block frequency as bars, proportions, and treemaps"></video><figcaption>Chart views: block frequency as bars, proportions, and treemaps</figcaption></figure><figure class="c-item"><video class="vid" src="img/ep-viewer.mp4" poster="img/ep-viewer.webp" autoplay muted loop playsinline aria-label="Random answer viewer with block filters"></video><figcaption>Random answer viewer with block filters</figcaption></figure><figure class="c-item"><video class="vid" src="img/ep-blocks.mp4" poster="img/ep-blocks.webp" autoplay muted loop playsinline aria-label="An answer decomposed into its blocks"></video><figcaption>An answer decomposed into its blocks</figcaption></figure></div><div class="car-nav"><button type="button" data-d="-1" aria-label="previous">&larr;</button><span class="car-count">1 / 3</span><button type="button" data-d="1" aria-label="next">&rarr;</button></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">playground tab</p>
+    <div><h2>Then build an explanation of your own.</h2><p>I wanted people to think about how their own explanations are constructed, not only read about others’. The playground lets you ask a question, assemble blocks into a chain, and see how the structure changes the answer.</p><div class="tour" data-tour aria-label="Playground"><ol class="t-list"><li><button type="button" class="t-step" data-i="0" aria-pressed="true"><span class="n">(01)</span><span class="t-title">Build a chain</span><span class="t-desc">Ask a question, pick from premade blocks or write your own, and generate an explanation from that structure.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="1" aria-pressed="false"><span class="n">(02)</span><span class="t-title">Branch from a block</span><span class="t-desc">Branch from any block to push the explanation in one direction, like more analogies, without losing the main chain.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="2" aria-pressed="false"><span class="n">(03)</span><span class="t-title">Highlight to a new block</span><span class="t-desc">Select a phrase in a generated explanation and turn it into a new block to explore.</span><i class="t-bar"></i></button></li><li><button type="button" class="t-step" data-i="3" aria-pressed="false"><span class="n">(04)</span><span class="t-title">Compare versions</span><span class="t-desc">Every explanation is saved with a timestamp so you can compare any two side by side.</span><i class="t-bar"></i></button></li></ol><div class="t-stage"><div class="t-screen" data-i="0"><video class="vid" src="img/ep-build.mp4" poster="img/ep-build.webp" autoplay muted loop playsinline aria-label="Build a chain"></video></div><div class="t-screen" data-i="1" hidden><video class="vid" src="img/ep-branch.mp4" poster="img/ep-branch.webp" autoplay muted loop playsinline aria-label="Branch from a block"></video></div><div class="t-screen" data-i="2" hidden><video class="vid" src="img/ep-highlight.mp4" poster="img/ep-highlight.webp" autoplay muted loop playsinline aria-label="Highlight to a new block"></video></div><div class="t-screen" data-i="3" hidden><video class="vid" src="img/ep-compare.mp4" poster="img/ep-compare.webp" autoplay muted loop playsinline aria-label="Compare versions"></video></div></div></div></div>
+  </section>
+  <section class="block">
+    <p class="label">fun facts</p>
+    <div><h2>Rare blocks, and a coconut cream ganache.</h2><p>Some block types showed up only once or twice, like “personal experiences,” “life advice,” and “evolutionary development of shame.” My favorite outlier was a cooking answer about whether coconut cream can make a non-dairy whipped ganache, written like a research paper, complete with a method, results, and threats to validity. It’s an open question whether rarities like these reflect each community’s culture or quirks in how the model parsed them.</p><figure class="shot "><img src="img/ep-rare.webp" alt="Rare blocks, and the coconut cream answer structured like a paper" loading="lazy"></figure></div>
+  </section>
+  <a class="next" href="puzzle-ai.html"><p class="meta">next project</p><p class="card-title">Puzzle AI</p></a>
+</main>
+<footer class="footer">
+  <div class="lingo">
+    <p class="tree" id="tree"><span class="c" data-l="S"><span class="c" data-l="NP"><span class="wd" data-de="Die" tabindex="0">The</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Sprache" tabindex="0">language</span></span></span> <span class="c" data-l="VP"><span class="wd" data-de="bedeuten" tabindex="0">mean</span> <span class="c" data-l="NP"><span class="wd" data-de="die" tabindex="0">the</span> <span class="wd" data-de="Grenzen" tabindex="0">limits</span> <span class="c" data-l="PP"><span class="wd" data-de="meiner" tabindex="0">of my</span> <span class="wd" data-de="Welt." tabindex="0">world.</span></span></span></span></span></p>
+    <p class="lingo-cap">ludwig wittgenstein, <i>tractatus</i> 5.6 &nbsp;/&nbsp; <button type="button" id="to-de">read it in the original</button></p>
+  </div>
+  <div class="foot">
+    <div>
+      <div>cambridge, ma <span id="clock" class="muted"></span></div>
+      <div class="muted">probably thinking about tools and people.</div>
+    </div>
+    <ul>
+      <li><a href="mailto:conch@stanford.edu">email</a></li>
+      <li><a href="https://www.instagram.com/connie.cheng/">instagram</a></li>
+      <li><a href="style.html">style guide</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="main.js?v=53"></script>
+</body>
+</html>

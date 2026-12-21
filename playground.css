@@ -1,0 +1,152 @@
+/* Playground test: one grid of numbered cells on white, solid hairlines between cells, no headings.
+   Each piece sits in the object it lives on (browser window, phone, vintage Mac, print, film strip);
+   Curio's laptop is cut out of its black background with a mask. Videos autoplay (not with reduced motion);
+   opening a piece shows it large with its label (the custom cursor moves into the dialog with it).
+   Page: lab.html (built by the scratchpad generator mkgrid3.py). Clicking empty page leaves a sticker (main.js). */
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gx{position:relative;--rule:#E2E1DD;--line:#4A4945;--soft:#76746F;padding:0 var(--gut) clamp(72px,10vw,140px)}
+
+/* page header: the same centered title as Writing (style.css .pg-head); a little less top room since .gx has padding */
+.gx .pg-head{position:relative;max-width:1360px;margin:0 auto;padding-top:clamp(80px,17vh,170px)}
+.gx-grid{list-style:none;margin:0 auto;padding:0;max-width:1360px;display:grid;grid-template-columns:repeat(4,1fr)}
+.gx-grid li{position:relative;aspect-ratio:1/.94}
+/* hairlines: each cell draws its right and bottom edge */
+.gx-grid li::before,.gx-grid li::after{content:"";position:absolute;pointer-events:none}
+.gx-grid li::before{top:0;bottom:0;right:0;width:1px;background:var(--rule)}
+.gx-grid li::after{left:0;right:0;bottom:0;height:1px;background:var(--rule)}
+/* outer frame: the grid draws its top and left edges; every cell draws its own right and bottom */
+.gx-grid{position:relative}
+.gx-grid::before,.gx-grid::after{content:"";position:absolute;pointer-events:none}
+.gx-grid::before{left:0;right:0;top:0;height:1px;background:var(--rule)}
+.gx-grid::after{top:0;bottom:0;left:0;width:1px;background:var(--rule)}
+
+.gx-hit{all:unset;box-sizing:border-box;position:absolute;inset:0;display:block;cursor:pointer}
+.gx-hit:focus-visible{outline:1.5px solid var(--ink);outline-offset:-8px}
+/* the number always shows; the name slides in beside it on hover */
+.gx-lab{position:absolute;left:20px;top:18px;right:20px;display:flex;align-items:center;gap:10px;min-width:0}
+.gx-n{flex:none;display:grid;place-items:center;width:22px;height:22px;border:1px solid #5E5D59;border-radius:50%;
+  font:400 10px/1 var(--sans);letter-spacing:.02em;color:#3F3E3B;transition:background-color .2s,color .2s}
+.gx-t{font-size:13px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:0;transform:translateX(-4px);transition:opacity .2s,transform .2s}
+.gx-obj{position:absolute;left:8%;right:8%;top:15%;bottom:7%;container-type:size;display:grid;place-items:center;
+  transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.gx-hit:hover .gx-obj,.gx-hit:focus-visible .gx-obj{transform:translateY(-6px)}
+.gx-hit:hover .gx-n,.gx-hit:focus-visible .gx-n{background:var(--accent);border-color:var(--accent);color:#fff}
+.gx-hit:hover .gx-t,.gx-hit:focus-visible .gx-t{opacity:1;transform:none}
+
+/* frames: each knows its own padding (--px, --py) so the piece always fits its cell */
+.fr{position:relative;display:block;--px:0px;--py:0px;filter:drop-shadow(0 10px 14px rgba(40,36,30,.16)) drop-shadow(0 1px 2px rgba(40,36,30,.12))}
+.fr img,.fr video{display:block;width:auto;height:auto;max-width:calc(100cqw - var(--px));max-height:calc(100cqh - var(--py))}
+
+/* browser window: a Safari-like toolbar (traffic lights, back/forward, address field) */
+.fr-web{--px:0px;--py:26px;padding-top:26px;border-radius:9px;background:#fff;overflow:hidden;
+  box-shadow:0 0 0 .5px rgba(0,0,0,.22)}
+.bw{position:absolute;left:0;right:0;top:0;height:26px;background:linear-gradient(#F7F6F5,#ECEBE9);box-shadow:inset 0 -.5px 0 rgba(0,0,0,.16)}
+.bw i{position:absolute;top:50%;font-style:normal}
+.bw-tl{left:10px;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:#FF5F57;
+  box-shadow:inset 0 0 0 .5px rgba(0,0,0,.14),13px 0 0 #FEBC2E,26px 0 0 #28C840}
+.bw-nav{left:54px;width:22px;height:8px;margin-top:-4px;opacity:.45;
+  background:linear-gradient(135deg,transparent 45%,#3F3E3B 45% 58%,transparent 58%) 0 0/4px 4px no-repeat,
+             linear-gradient(45deg,transparent 42%,#3F3E3B 42% 55%,transparent 55%) 0 4px/4px 4px no-repeat,
+             linear-gradient(225deg,transparent 45%,#3F3E3B 45% 58%,transparent 58%) 13px 0/4px 4px no-repeat,
+             linear-gradient(-45deg,transparent 42%,#3F3E3B 42% 55%,transparent 55%) 13px 4px/4px 4px no-repeat}
+.bw-url{left:50%;width:min(46%,190px);height:15px;margin:-7.5px 0 0;transform:translateX(-50%);border-radius:5px;background:rgba(0,0,0,.06);
+  font:500 7.5px/15px var(--sans);letter-spacing:.01em;color:#6B6A66;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 8px;box-sizing:border-box}
+
+/* phone: black glass, thin bezel, a pill-shaped camera island */
+.fr-phone{--px:12px;--py:12px;padding:6px;border-radius:24px;background:#16161A;box-shadow:0 0 0 1.5px #8D8C88,inset 0 0 0 1px #2B2B30}
+.fr-phone img,.fr-phone video{border-radius:18px}
+.ph-island{position:absolute;left:50%;top:12px;width:30%;height:9px;transform:translateX(-50%);border-radius:6px;background:#0B0B0D}
+
+/* vintage Mac (for the Keepsake): beige case, recessed screen, floppy slot, a foot */
+.fr-mac{width:min(calc(100cqw - 4px),calc((100cqh - 4px) / 1.18));aspect-ratio:1/1.18;
+  border-radius:5% / 4.2%;background:linear-gradient(170deg,#F0EADA,#E1D9C4 70%,#D9D0B9);
+  box-shadow:inset 2px 2px 0 rgba(255,255,255,.65),inset -2px -3px 0 rgba(120,105,75,.14),0 0 0 .5px rgba(90,78,55,.35)}
+.fr-mac::after{content:"";position:absolute;left:0;right:0;bottom:0;height:7%;border-radius:0 0 5% 5% / 0 0 60% 60%;
+  background:linear-gradient(#D6CDB4,#CEC4AA);box-shadow:inset 0 1px 0 rgba(120,105,75,.22)}
+.mac-scr{position:absolute;left:11%;right:11%;top:6.5%;padding:5.5%;border-radius:4% / 6%;
+  background:linear-gradient(#D3CAB1,#E6DFCB);box-shadow:inset 1.5px 2px 3px rgba(90,75,45,.35),inset -1px -1px 0 rgba(255,255,255,.5)}
+.fr-mac .mac-scr img{width:100%;max-width:none;max-height:none;aspect-ratio:3/2;object-fit:cover;border-radius:3%/4.5%;
+  box-shadow:0 0 0 5px #2C2B28,0 0 0 6px #3D3B36}
+.mac-slot{position:absolute;left:52%;width:31%;top:72%;height:1.8%;border-radius:2px;background:#45413A;
+  box-shadow:inset 0 1px 1px rgba(0,0,0,.5),0 1px 0 rgba(255,255,255,.6)}
+.mac-slot::after{content:"";position:absolute;right:-12%;top:-80%;width:6%;height:260%;border-radius:1px;background:rgba(120,105,75,.25)}
+
+/* print: white border */
+.fr-print{--px:24px;--py:24px;padding:12px;background:#FFFEFB}
+/* film: a frame with sprocket holes above and below */
+.fr-film{--px:16px;--py:40px;padding:20px 8px;background:#2E2D2A;border-radius:3px}
+.fr-film::before,.fr-film::after{content:"";position:absolute;left:8px;right:8px;height:6px;
+  background:repeating-linear-gradient(90deg,#fff 0 7px,transparent 7px 14px);border-radius:1px;opacity:.85}
+.fr-film::before{top:7px}
+.fr-film::after{bottom:7px}
+.fr-plain{--px:0px;--py:0px}
+
+/* Curio: keep only the laptop (screen lid + base) from a video shot on black */
+.cut-laptop{-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 698' preserveAspectRatio='none'%3E%3Cpath d='M143 640V36Q143 5 174 5H1044Q1075 5 1075 36V640ZM46 639H1171V662Q1171 686 1110 688H108Q46 686 46 662Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 698' preserveAspectRatio='none'%3E%3Cpath d='M143 640V36Q143 5 174 5H1044Q1075 5 1075 36V640ZM46 639H1171V662Q1171 686 1110 688H108Q46 686 46 662Z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+/* Sonic exploration: crop the white side bars out of the video */
+.crop{display:block;overflow:hidden}
+.crop-sonic{aspect-ratio:762/676;width:min(calc(100cqw - var(--px)),calc((100cqh - var(--py)) * 1.127))}
+.crop-sonic video{width:157.48%!important;max-width:none!important;max-height:none!important;margin-left:-32.28%}
+
+/* the sticker hint: a margin scrawl in the header's right corner, pointing down at the page */
+/* sticker hint: small grey text in a ring around a wax seal, top left; a gold star left beside it */
+.gx-corner{position:absolute;left:0;top:clamp(14px,3vh,40px);width:150px;height:112px;pointer-events:none}
+.gx-ring{position:absolute;left:0;top:0;width:104px;height:104px;overflow:visible}
+.gx-ring text{font:10.5px var(--mono);fill:var(--muted)}
+.gx-corner img{position:absolute;height:auto;filter:drop-shadow(0 6px 10px rgba(0,0,0,.14))}
+.gx-s1{width:46px;left:29px;top:28px;transform:rotate(11deg)}
+.gx-s2{width:30px;left:112px;top:70px;transform:rotate(-16deg)}
+
+/* the label card */
+.gx-lb{border:0;padding:0;background:transparent;width:min(1180px,94vw);max-width:none;max-height:none;overflow:visible}
+.gx-lb::backdrop{background:var(--bg)}
+.gx-card{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:center}
+.gx-stage{display:grid;place-items:center;min-height:0;filter:drop-shadow(0 24px 30px rgba(40,36,30,.22))}
+.gx-stage img,.gx-stage video{display:block;max-width:100%;max-height:82vh;width:auto;height:auto}
+.gx-stage .crop-sonic{width:min(100%,calc(82vh * 1.127))}
+.gx-label{font-size:14.5px;line-height:1.6;color:#3F3E3B}
+.gx-ln{margin:0;font:400 12px var(--sans);letter-spacing:.04em;color:var(--soft)}
+.gx-label h2{margin:8px 0 6px;font:300 32px/1.12 var(--serif);color:var(--ink)}
+.gx-meta{margin:0 0 18px;font-size:13px;color:var(--soft)}
+.gx-what,.gx-why{margin:0 0 12px}
+.gx-why::before{content:"why  ";font-size:12px;letter-spacing:.04em;color:var(--soft);white-space:pre}
+.gx-what:empty,.gx-why:empty,.gx-links:empty{display:none}
+.gx-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:18px 0 0}
+.gx-links a{color:var(--ink);text-decoration:underline;text-decoration-color:#A3A29D;text-underline-offset:4px}
+.gx-links a:hover{color:var(--vermilion);text-decoration-color:currentColor}
+.gx-nav{display:flex;gap:6px;margin:28px 0 0}
+.gx-nav button{width:34px;height:34px;border:1px solid #A3A29D;border-radius:50%;background:none;color:#3F3E3B;font:15px/1 var(--sans);cursor:pointer}
+.gx-nav button:hover{border-color:var(--ink);color:var(--ink)}
+.gx-x{position:fixed;top:18px;right:22px;width:40px;height:40px;border:0;background:none;font:300 30px/1 var(--sans);color:#3F3E3B;cursor:pointer}
+.gx-x:hover{color:var(--ink)}
+
+@media (max-width:1100px){
+  .gx-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:760px){
+  .gx-corner{top:18px;transform:scale(.86);transform-origin:left top}
+
+  .gx-grid{grid-template-columns:repeat(2,1fr)}
+  .gx-grid li{aspect-ratio:1/1.08}
+  .gx-lab{left:10px;top:10px;right:10px}
+  .gx-t{display:none}
+  .gx-obj{left:7%;right:7%;top:20%;bottom:7%}
+  .fr-web{--py:20px;padding-top:20px;border-radius:7px}
+  .bw{height:20px}.bw-tl{left:7px;width:6px;height:6px;margin-top:-3px;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.14),9px 0 0 #FEBC2E,18px 0 0 #28C840}
+  .bw-nav,.bw-url{display:none}
+  .fr-phone{--px:8px;--py:8px;padding:4px;border-radius:16px}
+  .fr-phone img,.fr-phone video{border-radius:12px}
+  .ph-island{top:8px;height:6px}
+  .fr-mac .mac-scr img{box-shadow:0 0 0 3px #2C2B28}
+  .fr-print{--px:14px;--py:14px;padding:7px}
+  .fr-film{--px:10px;--py:28px;padding:14px 5px}
+  .fr-film::before,.fr-film::after{left:5px;right:5px;height:4px}
+  .fr-film::before{top:5px}.fr-film::after{bottom:5px}
+  .gx-lb{width:100vw;height:100%;margin:0;max-height:100dvh;background:var(--bg);overflow:auto}
+  .gx-card{grid-template-columns:1fr;gap:20px;padding:64px 18px 32px}
+  .gx-stage img,.gx-stage video{max-height:56vh}
+  .gx-stage .crop-sonic{width:min(100%,calc(56vh * 1.127))}
+}
+@media (prefers-reduced-motion:reduce){.gx-obj,.gx-n,.gx-t{transition:none}}
+
