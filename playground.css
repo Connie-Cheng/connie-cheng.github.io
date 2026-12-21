@@ -150,3 +150,34 @@
 }
 @media (prefers-reduced-motion:reduce){.gx-obj,.gx-n,.gx-t{transition:none}}
 
+
+/* title easter egg: a little lever spins the title like a slot reel (playground.js) */
+.pg-title{position:relative;display:inline-block}
+.pg-title h1{margin:0}
+.gx-lever{position:absolute;left:100%;bottom:.15em;margin-left:10px;width:22px;height:29px;padding:0;border:0;background:none;color:#B4B4BC;cursor:pointer}
+.gx-lever svg{display:block;width:100%;height:100%;overflow:visible}
+.gx-arm{transform-box:view-box;transform-origin:13px 26px;transform:rotate(-14deg);transition:transform .25s}
+.gx-knob{fill:#B4B4BC;transition:fill .2s}
+.gx-lever:hover,.gx-lever:focus-visible{color:var(--muted)}
+.gx-lever:hover .gx-knob,.gx-lever:focus-visible .gx-knob,.gx-lever.pulled .gx-knob{fill:var(--accent)}
+.gx-lever.pulled .gx-arm{animation:gx-pull .7s cubic-bezier(.3,.7,.3,1)}
+@keyframes gx-pull{0%{transform:rotate(-14deg)}35%{transform:rotate(68deg)}60%{transform:rotate(-24deg)}80%{transform:rotate(-8deg)}100%{transform:rotate(-14deg)}}
+
+.reel{display:inline-block;vertical-align:top;height:1.5em;clip-path:inset(0 -100vw);transition-property:width}
+.reel-s{display:flex;flex-direction:column;align-items:center;will-change:transform}
+.rw{display:block;flex:none;height:1.5em;line-height:1.5em;white-space:nowrap;width:max-content}
+.rw-i{display:inline-block}
+.rw-workshop{font-family:var(--mono);font-weight:700;color:#3F53C9;letter-spacing:.02em}
+.rw-experiments{font-family:var(--serif);font-style:italic;font-weight:300;font-size:1.22em;line-height:1;color:#2F8A57}
+.rw-toybox{font-weight:600;letter-spacing:.01em}
+.rw-toybox i{display:inline-block;font-style:normal}
+.rw-toybox i:nth-child(1){color:#E5482A;transform:rotate(-6deg)}
+.rw-toybox i:nth-child(2){color:#E0A21B;transform:translateY(-2px) rotate(5deg)}
+.rw-toybox i:nth-child(3){color:#3F53C9;transform:rotate(-3deg)}
+.rw-toybox i:nth-child(4){color:#2F8A57;transform:translateY(2px) rotate(7deg)}
+.rw-toybox i:nth-child(5){color:#7A6BD8;transform:rotate(-5deg)}
+.rw-toybox i:nth-child(6){color:#E26FA0;transform:translateY(-1px) rotate(4deg)}
+.rw-sketchbook{font-family:var(--mono);font-style:italic;color:#C2571A}
+.rw.land .rw-i{animation:reel-land .45s cubic-bezier(.3,1.6,.5,1)}
+@keyframes reel-land{0%{transform:translateY(-14%)}100%{transform:none}}
+@media (prefers-reduced-motion:reduce){.gx-lever.pulled .gx-arm,.rw.land .rw-i{animation:none}}

@@ -47,3 +47,52 @@
     else if (e.key === 'ArrowLeft'){ e.preventDefault(); show(cur - 1); }
   });
 })();
+
+// Title easter egg: pull the lever and the title spins like a slot reel through five names,
+// each in its own font and colour, landing on a different one each pull.
+(function(){
+  const lever = document.querySelector('.gx-lever'), h1 = document.querySelector('.pg-title h1');
+  if (!lever || !h1) return;
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const WORDS = ['Playground', 'Workshop', 'Experiments', 'Toybox', 'Sketchbook'];
+  const rnd = n => Math.floor(Math.random() * n);
+  const mk = k => {
+    const w = WORDS[k], o = document.createElement('span'), i = document.createElement('span');
+    o.className = 'rw'; i.className = 'rw-i rw-' + w.toLowerCase();
+    if (w === 'Toybox') [...w].forEach(c => { const l = document.createElement('i'); l.textContent = c; i.append(l); });
+    else i.textContent = w;
+    o.append(i); return o;
+  };
+  let cur = 0, win = null, strip = null, busy = false;
+  function setup(){
+    win = document.createElement('span'); win.className = 'reel'; win.setAttribute('aria-hidden', 'true');
+    strip = document.createElement('span'); strip.className = 'reel-s'; win.append(strip);
+    strip.append(mk(cur)); h1.replaceChildren(win); h1.setAttribute('aria-label', WORDS[cur]);
+    win.style.width = strip.firstChild.offsetWidth + 'px';
+  }
+  lever.addEventListener('click', () => {
+    if (busy) return; busy = true;
+    if (!win) setup();
+    let next; do next = rnd(WORDS.length); while (next === cur);
+    const seq = [cur], laps = still ? 0 : 11 + rnd(4);
+    for (let i = 0; i < laps; i++){ let k; do k = rnd(WORDS.length); while (k === seq[seq.length - 1] || (i === laps - 1 && k === next)); seq.push(k); }
+    seq.push(next);
+    strip.style.transition = 'none'; strip.style.transform = 'none';
+    strip.replaceChildren(...seq.map(mk));
+    const target = strip.lastChild, h = win.offsetHeight, D = still ? 0 : 1600;
+    lever.classList.remove('pulled'); void lever.offsetWidth; lever.classList.add('pulled');
+    requestAnimationFrame(() => {
+      strip.style.transition = `transform ${D}ms cubic-bezier(.12,.7,.16,1)`;
+      strip.style.transform = `translateY(${-(seq.length - 1) * h}px)`;
+      win.style.transition = D ? `width ${D * .5}ms ease ${D * .5}ms` : 'none';
+      win.style.width = target.offsetWidth + 'px';
+    });
+    setTimeout(() => {
+      cur = next; const w = mk(cur);
+      strip.style.transition = 'none'; strip.style.transform = 'none'; strip.replaceChildren(w);
+      h1.setAttribute('aria-label', WORDS[cur]); w.classList.add('land');
+      setTimeout(() => lever.classList.remove('pulled'), 300);
+      busy = false;
+    }, D + 40);
+  });
+})();
