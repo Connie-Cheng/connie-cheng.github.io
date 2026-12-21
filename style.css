@@ -922,7 +922,7 @@ a:hover{color:var(--ink)}
 .csheet.film .cs-n{top:auto;bottom:2px;left:4px;font-size:9px;color:#F2B544;opacity:.95;text-shadow:0 0 2px rgba(0,0,0,.6)}
 .cs-edge{position:absolute;left:calc(100% + 6px);top:50%;transform:translateY(-50%) rotate(180deg);writing-mode:vertical-rl;
   font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:#C9892B;white-space:nowrap}
-@media (max-width:860px){
+@media (max-width:1199px){
   .csheet.film{grid-template-columns:1fr;max-width:none;gap:14px}
   .cs-film{transform:rotate(-.6deg);padding:17px 0}
   .cs-film::before,.cs-film::after{top:auto;bottom:auto;left:6px;right:6px;width:auto;height:7px;
@@ -1248,3 +1248,5 @@ main.journal{max-width:none}
 .sg .pg-head{padding-top:clamp(80px,17vh,170px)}
 .sg-sec{max-width:1040px;margin:0 auto}
 .sg-sec h2{font:13px/1.4 var(--mono);color:var(--muted);letter-spacing:0;margin:0 0 24px}
+/* About: the photo always takes its column's width (it was taking its height from the film strip and sliding under it at 860-1200px) */
+.csheet.film .cs-big{width:100%;height:auto;align-self:start}

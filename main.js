@@ -258,6 +258,9 @@
     };
     wall.addEventListener('click', e => {
       if (e.target.closest('a,button,summary,video,img,.piece,.journal,.pg-filter,.lightbox,input')) return;
+      // keep a clear margin around anything marked data-no-stickers (the Playground title and its lever)
+      if ([...wall.querySelectorAll('[data-no-stickers]')].some(z => { const q = z.getBoundingClientRect(), m = 70;
+        return e.clientX > q.left - m && e.clientX < q.right + m && e.clientY > q.top - m && e.clientY < q.bottom + m; })) return;
       if (!bag.length) refill();
       const s = bag.shift(); last = s;
       const r = wall.getBoundingClientRect();

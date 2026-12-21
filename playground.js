@@ -48,18 +48,19 @@
   });
 })();
 
-// Title easter egg: pull the lever and the title spins like a slot reel through seven names,
+// Title easter egg: pull the lever and the title spins like a slot reel through eight names,
 // each in its own font and colour, landing on a different one each pull.
 (function(){
   const lever = document.querySelector('.gx-lever'), h1 = document.querySelector('.pg-title h1');
   if (!lever || !h1) return;
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const WORDS = ['Playground', 'Workshop', 'Experiments', 'Toybox', 'Sketchbook', 'Sandbox', 'Side quests'];
+  const WORDS = ['Playground', 'Workshop', 'Experiments', 'Toybox', 'Sketchbook', 'Sandbox', 'Side quests', 'fun_builds()'];
   const rnd = n => Math.floor(Math.random() * n);
   const mk = k => {
     const w = WORDS[k], o = document.createElement('span'), i = document.createElement('span');
-    o.className = 'rw'; i.className = 'rw-i rw-' + w.toLowerCase().replace(/ /g, '-');
+    o.className = 'rw'; i.className = 'rw-i rw-' + w.toLowerCase().replace(/[^a-z]+/g, '-').replace(/-$/, '');
     if (w === 'Toybox') [...w].forEach(c => { const l = document.createElement('i'); l.textContent = c; i.append(l); });
+    else if (w.endsWith('()')){ const f = document.createElement('span'), p = document.createElement('span'); f.textContent = w.slice(0, -2); p.className = 'pn'; p.textContent = '()'; i.append(f, p); }
     else i.textContent = w;
     o.append(i); return o;
   };
